@@ -4,6 +4,14 @@
 
 2016–2025 yıllarına ait gerçek TÜİK verileriyle Türkiye'nin 81 ilinde ölümlü veya yaralanmalı trafik kazalarını inceleyen, yedi coğrafi bölgeyi karşılaştıran ve 2026–2027 için makine öğrenmesi tahminleri üreten bağımsız öğrenci projesi.
 
+## 🌐 İnteraktif Türkiye Trafik Kazaları Atlası
+
+**[Canlı uygulamayı aç — 81 ilde interaktif analiz](https://turkiye-trafik-kazalari-hikmet-emre.rustypineapple32.chatgpt.site)**
+
+Haritada illeri seçin; yıl, bölge, yerleşim türü, kaza, ölü ve yaralı verilerini filtreleyin. 2027 senaryolarını karşılaştırın, 23 slaytı inceleyin ve CSV verilerini indirin.
+
+[Web uygulaması kaynak kodları ve varlıkları (ZIP)](Trafik_Kazalari_Atlas_Web.zip). Arşivi çıkarıp `index.html` dosyasını tarayıcıda açabilirsiniz.
+
 ![2016–2025 trafik kazaları haritası](sunum/grafikler/map_history.png)
 
 ## Veri seti
