@@ -1,0 +1,31 @@
+﻿hedef_yil,model,degisken,onem
+2026,Random Forest,yerlesim_disi,0.003681445543398692
+2026,Random Forest,log_kaza,0.008767070171514884
+2026,Random Forest,log_kaza_lag1,0.008722746505773024
+2026,Random Forest,log_kaza_lag2,0.013296044015602387
+2026,Random Forest,degisim_son1,0.026935170988559857
+2026,Random Forest,degisim_onceki1,0.011348506678048846
+2026,Random Forest,degisim_2yil,0.044925016402833404
+2026,Random Forest,olu_sayisi_oran,0.021329069266352536
+2026,Random Forest,olu_sayisi_onceki_oran,0.019270830987359756
+2026,Random Forest,olu_sayisi_son_degisim,0.015332263451377441
+2026,Random Forest,yarali_sayisi_oran,0.04856534944597466
+2026,Random Forest,yarali_sayisi_onceki_oran,0.02591990871746173
+2026,Random Forest,yarali_sayisi_son_degisim,0.020289976701422047
+2026,Random Forest,ulke_1yil_degisim,0.31381812734246217
+2026,Random Forest,ulke_2yil_degisim,0.41779847378185864
+2027,XGBoost,yerlesim_disi,0.24205325543880463
+2027,XGBoost,log_kaza,0.012688443064689636
+2027,XGBoost,log_kaza_lag1,0.01376792136579752
+2027,XGBoost,log_kaza_lag2,0.014018270187079906
+2027,XGBoost,degisim_son1,0.029196929186582565
+2027,XGBoost,degisim_onceki1,0.01658899337053299
+2027,XGBoost,degisim_2yil,0.01942671462893486
+2027,XGBoost,olu_sayisi_oran,0.03571770340204239
+2027,XGBoost,olu_sayisi_onceki_oran,0.02365046739578247
+2027,XGBoost,olu_sayisi_son_degisim,0.010690264403820038
+2027,XGBoost,yarali_sayisi_oran,0.11010656505823135
+2027,XGBoost,yarali_sayisi_onceki_oran,0.02579520456492901
+2027,XGBoost,yarali_sayisi_son_degisim,0.0232456736266613
+2027,XGBoost,ulke_1yil_degisim,0.19434025883674622
+2027,XGBoost,ulke_2yil_degisim,0.22871331870555878

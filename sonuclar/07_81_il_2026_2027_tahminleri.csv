@@ -1,0 +1,163 @@
+﻿hedef_yil,plaka,il,model,2025_gercek_kaza,tahmin_kaza,degisim_2025_yuzde,sira_kaza_sayisi
+2026,34,İstanbul,Random Forest,39266,43459,10.68,1
+2026,6,Ankara,Random Forest,17548,19490,11.07,2
+2026,35,İzmir,Random Forest,15516,17322,11.64,3
+2026,7,Antalya,Random Forest,14243,15905,11.67,4
+2026,16,Bursa,Random Forest,10294,11461,11.34,5
+2026,42,Konya,Random Forest,9298,10225,9.97,6
+2026,33,Mersin,Random Forest,8646,9727,12.5,7
+2026,31,Hatay,Random Forest,7987,8839,10.67,8
+2026,41,Kocaeli,Random Forest,7825,8570,9.52,9
+2026,48,Muğla,Random Forest,7193,8011,11.37,10
+2026,1,Adana,Random Forest,6766,7520,11.14,11
+2026,27,Gaziantep,Random Forest,6532,7292,11.64,12
+2026,45,Manisa,Random Forest,6528,7146,9.47,13
+2026,9,Aydın,Random Forest,6035,6657,10.31,14
+2026,10,Balıkesir,Random Forest,5713,6217,8.82,15
+2026,55,Samsun,Random Forest,5621,6210,10.48,16
+2026,38,Kayseri,Random Forest,5246,5843,11.38,17
+2026,20,Denizli,Random Forest,4623,5125,10.86,18
+2026,46,Kahramanmaraş,Random Forest,4487,4945,10.21,19
+2026,63,Şanlıurfa,Random Forest,4396,4828,9.83,20
+2026,54,Sakarya,Random Forest,4373,4731,8.19,21
+2026,59,Tekirdağ,Random Forest,3972,4397,10.7,22
+2026,21,Diyarbakır,Random Forest,3696,4059,9.82,23
+2026,80,Osmaniye,Random Forest,3255,3566,9.55,24
+2026,26,Eskişehir,Random Forest,3178,3538,11.33,25
+2026,52,Ordu,Random Forest,2919,3221,10.35,26
+2026,3,Afyonkarahisar,Random Forest,2869,3068,6.94,27
+2026,44,Malatya,Random Forest,2610,2888,10.65,28
+2026,60,Tokat,Random Forest,2629,2861,8.82,29
+2026,61,Trabzon,Random Forest,2540,2795,10.04,30
+2026,17,Çanakkale,Random Forest,2498,2697,7.97,31
+2026,19,Çorum,Random Forest,2444,2627,7.49,32
+2026,2,Adıyaman,Random Forest,2235,2431,8.77,33
+2026,32,Isparta,Random Forest,2167,2396,10.57,34
+2026,43,Kütahya,Random Forest,2131,2261,6.1,35
+2026,65,Van,Random Forest,2039,2238,9.76,36
+2026,58,Sivas,Random Forest,2127,2231,4.89,37
+2026,67,Zonguldak,Random Forest,1887,2110,11.82,38
+2026,47,Mardin,Random Forest,1736,1868,7.6,39
+2026,5,Amasya,Random Forest,1699,1832,7.83,40
+2026,50,Nevşehir,Random Forest,1676,1803,7.58,41
+2026,25,Erzurum,Random Forest,1671,1774,6.16,42
+2026,68,Aksaray,Random Forest,1593,1742,9.35,43
+2026,51,Niğde,Random Forest,1584,1719,8.52,44
+2026,72,Batman,Random Forest,1573,1716,9.09,45
+2026,64,Uşak,Random Forest,1562,1696,8.58,46
+2026,81,Düzce,Random Forest,1549,1685,8.78,47
+2026,77,Yalova,Random Forest,1485,1620,9.09,48
+2026,23,Elazığ,Random Forest,1476,1603,8.6,49
+2026,15,Burdur,Random Forest,1467,1600,9.07,50
+2026,66,Yozgat,Random Forest,1390,1468,5.61,51
+2026,22,Edirne,Random Forest,1279,1405,9.85,52
+2026,28,Giresun,Random Forest,1280,1392,8.75,53
+2026,71,Kırıkkale,Random Forest,1242,1359,9.42,54
+2026,70,Karaman,Random Forest,1186,1318,11.13,55
+2026,37,Kastamonu,Random Forest,1213,1301,7.25,56
+2026,53,Rize,Random Forest,1151,1253,8.86,57
+2026,39,Kırklareli,Random Forest,1166,1239,6.26,58
+2026,24,Erzincan,Random Forest,1099,1187,8.01,59
+2026,14,Bolu,Random Forest,1117,1178,5.46,60
+2026,11,Bilecik,Random Forest,1026,1111,8.28,61
+2026,78,Karabük,Random Forest,992,1092,10.08,62
+2026,73,Şırnak,Random Forest,990,1056,6.67,63
+2026,40,Kırşehir,Random Forest,898,984,9.58,64
+2026,57,Sinop,Random Forest,919,984,7.07,64
+2026,4,Ağrı,Random Forest,947,969,2.32,66
+2026,56,Siirt,Random Forest,831,923,11.07,67
+2026,18,Çankırı,Random Forest,853,890,4.34,68
+2026,12,Bingöl,Random Forest,821,856,4.26,69
+2026,13,Bitlis,Random Forest,782,811,3.71,70
+2026,79,Kilis,Random Forest,706,801,13.46,71
+2026,74,Bartın,Random Forest,657,734,11.72,72
+2026,36,Kars,Random Forest,572,588,2.8,73
+2026,49,Muş,Random Forest,545,582,6.79,74
+2026,76,Iğdır,Random Forest,520,561,7.88,75
+2026,29,Gümüşhane,Random Forest,423,431,1.89,76
+2026,8,Artvin,Random Forest,340,363,6.76,77
+2026,30,Hakkari,Random Forest,318,333,4.72,78
+2026,62,Tunceli,Random Forest,253,255,0.79,79
+2026,69,Bayburt,Random Forest,233,239,2.58,80
+2026,75,Ardahan,Random Forest,169,167,-1.18,81
+2027,34,İstanbul,XGBoost,39266,46217,17.7,1
+2027,6,Ankara,XGBoost,17548,20717,18.06,2
+2027,35,İzmir,XGBoost,15516,18444,18.87,3
+2027,7,Antalya,XGBoost,14243,16845,18.27,4
+2027,16,Bursa,XGBoost,10294,12146,17.99,5
+2027,42,Konya,XGBoost,9298,10822,16.39,6
+2027,33,Mersin,XGBoost,8646,10380,20.06,7
+2027,31,Hatay,XGBoost,7987,9323,16.73,8
+2027,41,Kocaeli,XGBoost,7825,9142,16.83,9
+2027,48,Muğla,XGBoost,7193,8634,20.03,10
+2027,1,Adana,XGBoost,6766,8153,20.5,11
+2027,45,Manisa,XGBoost,6528,7650,17.19,12
+2027,27,Gaziantep,XGBoost,6532,7612,16.53,13
+2027,9,Aydın,XGBoost,6035,7030,16.49,14
+2027,10,Balıkesir,XGBoost,5713,6724,17.7,15
+2027,55,Samsun,XGBoost,5621,6614,17.67,16
+2027,38,Kayseri,XGBoost,5246,6204,18.26,17
+2027,20,Denizli,XGBoost,4623,5532,19.66,18
+2027,46,Kahramanmaraş,XGBoost,4487,5378,19.86,19
+2027,63,Şanlıurfa,XGBoost,4396,5177,17.77,20
+2027,54,Sakarya,XGBoost,4373,5087,16.33,21
+2027,59,Tekirdağ,XGBoost,3972,4757,19.76,22
+2027,21,Diyarbakır,XGBoost,3696,4337,17.34,23
+2027,80,Osmaniye,XGBoost,3255,3848,18.22,24
+2027,26,Eskişehir,XGBoost,3178,3792,19.32,25
+2027,52,Ordu,XGBoost,2919,3453,18.29,26
+2027,3,Afyonkarahisar,XGBoost,2869,3284,14.46,27
+2027,44,Malatya,XGBoost,2610,3150,20.69,28
+2027,60,Tokat,XGBoost,2629,3090,17.54,29
+2027,61,Trabzon,XGBoost,2540,2988,17.64,30
+2027,17,Çanakkale,XGBoost,2498,2949,18.05,31
+2027,19,Çorum,XGBoost,2444,2779,13.71,32
+2027,2,Adıyaman,XGBoost,2235,2681,19.96,33
+2027,32,Isparta,XGBoost,2167,2587,19.38,34
+2027,43,Kütahya,XGBoost,2131,2426,13.84,35
+2027,58,Sivas,XGBoost,2127,2424,13.96,36
+2027,65,Van,XGBoost,2039,2396,17.51,37
+2027,67,Zonguldak,XGBoost,1887,2262,19.87,38
+2027,47,Mardin,XGBoost,1736,2005,15.5,39
+2027,5,Amasya,XGBoost,1699,1995,17.42,40
+2027,50,Nevşehir,XGBoost,1676,1957,16.77,41
+2027,25,Erzurum,XGBoost,1671,1913,14.48,42
+2027,64,Uşak,XGBoost,1562,1874,19.97,43
+2027,68,Aksaray,XGBoost,1593,1868,17.26,44
+2027,51,Niğde,XGBoost,1584,1847,16.6,45
+2027,81,Düzce,XGBoost,1549,1846,19.17,46
+2027,72,Batman,XGBoost,1573,1783,13.35,47
+2027,77,Yalova,XGBoost,1485,1742,17.31,48
+2027,15,Burdur,XGBoost,1467,1741,18.68,49
+2027,23,Elazığ,XGBoost,1476,1719,16.46,50
+2027,66,Yozgat,XGBoost,1390,1550,11.51,51
+2027,22,Edirne,XGBoost,1279,1534,19.94,52
+2027,28,Giresun,XGBoost,1280,1484,15.94,53
+2027,71,Kırıkkale,XGBoost,1242,1439,15.86,54
+2027,70,Karaman,XGBoost,1186,1423,19.98,55
+2027,37,Kastamonu,XGBoost,1213,1386,14.26,56
+2027,53,Rize,XGBoost,1151,1371,19.11,57
+2027,39,Kırklareli,XGBoost,1166,1341,15.01,58
+2027,14,Bolu,XGBoost,1117,1277,14.32,59
+2027,24,Erzincan,XGBoost,1099,1277,16.2,59
+2027,11,Bilecik,XGBoost,1026,1201,17.06,61
+2027,78,Karabük,XGBoost,992,1181,19.05,62
+2027,73,Şırnak,XGBoost,990,1164,17.58,63
+2027,40,Kırşehir,XGBoost,898,1072,19.38,64
+2027,57,Sinop,XGBoost,919,1049,14.15,65
+2027,56,Siirt,XGBoost,831,1022,22.98,66
+2027,4,Ağrı,XGBoost,947,1006,6.23,67
+2027,18,Çankırı,XGBoost,853,966,13.25,68
+2027,12,Bingöl,XGBoost,821,900,9.62,69
+2027,79,Kilis,XGBoost,706,892,26.35,70
+2027,13,Bitlis,XGBoost,782,855,9.34,71
+2027,74,Bartın,XGBoost,657,768,16.89,72
+2027,36,Kars,XGBoost,572,639,11.71,73
+2027,76,Iğdır,XGBoost,520,628,20.77,74
+2027,49,Muş,XGBoost,545,592,8.62,75
+2027,29,Gümüşhane,XGBoost,423,452,6.86,76
+2027,8,Artvin,XGBoost,340,385,13.24,77
+2027,30,Hakkari,XGBoost,318,360,13.21,78
+2027,62,Tunceli,XGBoost,253,266,5.14,79
+2027,69,Bayburt,XGBoost,233,243,4.29,80
+2027,75,Ardahan,XGBoost,169,173,2.37,81

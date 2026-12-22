@@ -1,0 +1,163 @@
+﻿hedef_yil,plaka,il,2025_gercek_kaza,Geçmiş 2 yıl trendi,Gradient Boosting,Random Forest,Son gözlem,XGBoost,dogrulamada_en_iyi_model,secilen_ml_model,referans_tahmini,ml_tahmini,referans_sirasi
+2026,34,İstanbul,39266,48694,43052,43459,39266,41462,Geçmiş 2 yıl trendi,Random Forest,48694,43459,1
+2026,6,Ankara,17548,18780,18992,19490,17548,18043,Geçmiş 2 yıl trendi,Random Forest,18780,19490,2
+2026,35,İzmir,15516,16653,16836,17322,15516,15964,Geçmiş 2 yıl trendi,Random Forest,16653,17322,3
+2026,7,Antalya,14243,15510,15542,15905,14243,14824,Geçmiş 2 yıl trendi,Random Forest,15510,15905,4
+2026,16,Bursa,10294,11392,11175,11461,10294,10840,Geçmiş 2 yıl trendi,Random Forest,11392,11461,5
+2026,42,Konya,9298,10142,10033,10225,9298,9638,Geçmiş 2 yıl trendi,Random Forest,10142,10225,6
+2026,31,Hatay,7987,9691,8716,8839,7987,8375,Geçmiş 2 yıl trendi,Random Forest,9691,8839,7
+2026,41,Kocaeli,7825,9363,8396,8570,7825,8196,Geçmiş 2 yıl trendi,Random Forest,9363,8570,8
+2026,33,Mersin,8646,9011,9497,9727,8646,8983,Geçmiş 2 yıl trendi,Random Forest,9011,9727,9
+2026,48,Muğla,7193,7609,7815,8011,7193,7424,Geçmiş 2 yıl trendi,Random Forest,7609,8011,10
+2026,27,Gaziantep,6532,7422,7068,7292,6532,6857,Geçmiş 2 yıl trendi,Random Forest,7422,7292,11
+2026,45,Manisa,6528,7345,7077,7146,6528,6810,Geçmiş 2 yıl trendi,Random Forest,7345,7146,12
+2026,1,Adana,6766,7177,7360,7520,6766,7041,Geçmiş 2 yıl trendi,Random Forest,7177,7520,13
+2026,9,Aydın,6035,6620,6534,6657,6035,6290,Geçmiş 2 yıl trendi,Random Forest,6620,6657,14
+2026,55,Samsun,5621,6375,6051,6210,5621,5907,Geçmiş 2 yıl trendi,Random Forest,6375,6210,15
+2026,10,Balıkesir,5713,6127,6058,6217,5713,5898,Geçmiş 2 yıl trendi,Random Forest,6127,6217,16
+2026,38,Kayseri,5246,5471,5603,5843,5246,5343,Geçmiş 2 yıl trendi,Random Forest,5471,5843,17
+2026,20,Denizli,4623,5147,5013,5125,4623,4874,Geçmiş 2 yıl trendi,Random Forest,5147,5125,18
+2026,46,Kahramanmaraş,4487,5030,4762,4945,4487,4645,Geçmiş 2 yıl trendi,Random Forest,5030,4945,19
+2026,54,Sakarya,4373,4882,4669,4731,4373,4507,Geçmiş 2 yıl trendi,Random Forest,4882,4731,20
+2026,59,Tekirdağ,3972,4376,4282,4397,3972,4149,Geçmiş 2 yıl trendi,Random Forest,4376,4397,21
+2026,63,Şanlıurfa,4396,4234,4727,4828,4396,4493,Geçmiş 2 yıl trendi,Random Forest,4234,4828,22
+2026,21,Diyarbakır,3696,3973,3919,4059,3696,3810,Geçmiş 2 yıl trendi,Random Forest,3973,4059,23
+2026,80,Osmaniye,3255,3646,3503,3566,3255,3392,Geçmiş 2 yıl trendi,Random Forest,3646,3566,24
+2026,26,Eskişehir,3178,3460,3459,3538,3178,3337,Geçmiş 2 yıl trendi,Random Forest,3460,3538,25
+2026,52,Ordu,2919,3327,3173,3221,2919,3054,Geçmiş 2 yıl trendi,Random Forest,3327,3221,26
+2026,3,Afyonkarahisar,2869,3119,2957,3068,2869,2900,Geçmiş 2 yıl trendi,Random Forest,3119,3068,27
+2026,61,Trabzon,2540,2975,2746,2795,2540,2658,Geçmiş 2 yıl trendi,Random Forest,2975,2795,28
+2026,44,Malatya,2610,2918,2794,2888,2610,2729,Geçmiş 2 yıl trendi,Random Forest,2918,2888,29
+2026,60,Tokat,2629,2909,2783,2861,2629,2706,Geçmiş 2 yıl trendi,Random Forest,2909,2861,30
+2026,19,Çorum,2444,2739,2575,2627,2444,2479,Geçmiş 2 yıl trendi,Random Forest,2739,2627,31
+2026,2,Adıyaman,2235,2631,2381,2431,2235,2310,Geçmiş 2 yıl trendi,Random Forest,2631,2431,32
+2026,17,Çanakkale,2498,2620,2641,2697,2498,2517,Geçmiş 2 yıl trendi,Random Forest,2620,2697,33
+2026,43,Kütahya,2131,2524,2245,2261,2131,2166,Geçmiş 2 yıl trendi,Random Forest,2524,2261,34
+2026,32,Isparta,2167,2482,2334,2396,2167,2272,Geçmiş 2 yıl trendi,Random Forest,2482,2396,35
+2026,58,Sivas,2127,2304,2170,2231,2127,2109,Geçmiş 2 yıl trendi,Random Forest,2304,2231,36
+2026,65,Van,2039,2239,2161,2238,2039,2064,Geçmiş 2 yıl trendi,Random Forest,2239,2238,37
+2026,67,Zonguldak,1887,2064,2048,2110,1887,1978,Geçmiş 2 yıl trendi,Random Forest,2064,2110,38
+2026,47,Mardin,1736,1925,1798,1868,1736,1749,Geçmiş 2 yıl trendi,Random Forest,1925,1868,39
+2026,5,Amasya,1699,1918,1793,1832,1699,1743,Geçmiş 2 yıl trendi,Random Forest,1918,1832,40
+2026,72,Batman,1573,1865,1671,1716,1573,1603,Geçmiş 2 yıl trendi,Random Forest,1865,1716,41
+2026,25,Erzurum,1671,1837,1724,1774,1671,1652,Geçmiş 2 yıl trendi,Random Forest,1837,1774,42
+2026,50,Nevşehir,1676,1805,1780,1803,1676,1684,Geçmiş 2 yıl trendi,Random Forest,1805,1803,43
+2026,51,Niğde,1584,1783,1669,1719,1584,1611,Geçmiş 2 yıl trendi,Random Forest,1783,1719,44
+2026,64,Uşak,1562,1752,1656,1696,1562,1609,Geçmiş 2 yıl trendi,Random Forest,1752,1696,45
+2026,77,Yalova,1485,1731,1607,1620,1485,1541,Geçmiş 2 yıl trendi,Random Forest,1731,1620,46
+2026,81,Düzce,1549,1620,1656,1685,1549,1574,Geçmiş 2 yıl trendi,Random Forest,1620,1685,47
+2026,68,Aksaray,1593,1592,1683,1742,1593,1611,Geçmiş 2 yıl trendi,Random Forest,1592,1742,48
+2026,23,Elazığ,1476,1565,1545,1603,1476,1467,Geçmiş 2 yıl trendi,Random Forest,1565,1603,49
+2026,15,Burdur,1467,1550,1562,1600,1467,1517,Geçmiş 2 yıl trendi,Random Forest,1550,1600,50
+2026,66,Yozgat,1390,1468,1423,1468,1390,1377,Geçmiş 2 yıl trendi,Random Forest,1468,1468,51
+2026,28,Giresun,1280,1418,1348,1392,1280,1300,Geçmiş 2 yıl trendi,Random Forest,1418,1392,52
+2026,71,Kırıkkale,1242,1393,1307,1359,1242,1263,Geçmiş 2 yıl trendi,Random Forest,1393,1359,53
+2026,22,Edirne,1279,1348,1376,1405,1279,1328,Geçmiş 2 yıl trendi,Random Forest,1348,1405,54
+2026,53,Rize,1151,1280,1224,1253,1151,1188,Geçmiş 2 yıl trendi,Random Forest,1280,1253,55
+2026,37,Kastamonu,1213,1277,1261,1301,1213,1223,Geçmiş 2 yıl trendi,Random Forest,1277,1301,56
+2026,70,Karaman,1186,1274,1292,1318,1186,1230,Geçmiş 2 yıl trendi,Random Forest,1274,1318,57
+2026,14,Bolu,1117,1237,1151,1178,1117,1120,Geçmiş 2 yıl trendi,Random Forest,1237,1178,58
+2026,39,Kırklareli,1166,1219,1216,1239,1166,1161,Geçmiş 2 yıl trendi,Random Forest,1219,1239,59
+2026,24,Erzincan,1099,1143,1150,1187,1099,1102,Geçmiş 2 yıl trendi,Random Forest,1143,1187,60
+2026,78,Karabük,992,1138,1060,1092,992,1032,Geçmiş 2 yıl trendi,Random Forest,1138,1092,61
+2026,73,Şırnak,990,1134,1036,1056,990,1002,Geçmiş 2 yıl trendi,Random Forest,1134,1056,62
+2026,11,Bilecik,1026,1120,1075,1111,1026,1045,Geçmiş 2 yıl trendi,Random Forest,1120,1111,63
+2026,4,Ağrı,947,1097,945,969,947,918,Geçmiş 2 yıl trendi,Random Forest,1097,969,64
+2026,57,Sinop,919,1036,965,984,919,937,Geçmiş 2 yıl trendi,Random Forest,1036,984,65
+2026,40,Kırşehir,898,1004,962,984,898,929,Geçmiş 2 yıl trendi,Random Forest,1004,984,66
+2026,56,Siirt,831,978,904,923,831,876,Geçmiş 2 yıl trendi,Random Forest,978,923,67
+2026,18,Çankırı,853,929,866,890,853,848,Geçmiş 2 yıl trendi,Random Forest,929,890,68
+2026,12,Bingöl,821,888,825,856,821,797,Geçmiş 2 yıl trendi,Random Forest,888,856,69
+2026,13,Bitlis,782,880,776,811,782,758,Geçmiş 2 yıl trendi,Random Forest,880,811,70
+2026,74,Bartın,657,684,694,734,657,663,Geçmiş 2 yıl trendi,Random Forest,684,734,71
+2026,36,Kars,572,675,583,588,572,560,Geçmiş 2 yıl trendi,Random Forest,675,588,72
+2026,76,Iğdır,520,648,559,561,520,542,Geçmiş 2 yıl trendi,Random Forest,648,561,73
+2026,79,Kilis,706,622,797,801,706,754,Geçmiş 2 yıl trendi,Random Forest,622,801,74
+2026,49,Muş,545,582,553,582,545,535,Geçmiş 2 yıl trendi,Random Forest,582,582,75
+2026,29,Gümüşhane,423,447,417,431,423,398,Geçmiş 2 yıl trendi,Random Forest,447,431,76
+2026,30,Hakkari,318,348,332,333,318,324,Geçmiş 2 yıl trendi,Random Forest,348,333,77
+2026,8,Artvin,340,327,347,363,340,335,Geçmiş 2 yıl trendi,Random Forest,327,363,78
+2026,62,Tunceli,253,286,249,255,253,237,Geçmiş 2 yıl trendi,Random Forest,286,255,79
+2026,69,Bayburt,233,256,237,239,233,225,Geçmiş 2 yıl trendi,Random Forest,256,239,80
+2026,75,Ardahan,169,167,162,167,169,160,Geçmiş 2 yıl trendi,Random Forest,167,167,81
+2027,34,İstanbul,39266,60444,51620,50836,39266,46217,Geçmiş 2 yıl trendi,XGBoost,60444,46217,1
+2027,6,Ankara,17548,20110,22966,23397,17548,20717,Geçmiş 2 yıl trendi,XGBoost,20110,20717,2
+2027,35,İzmir,15516,17878,20443,20829,15516,18444,Geçmiş 2 yıl trendi,XGBoost,17878,18444,3
+2027,7,Antalya,14243,16902,18756,19076,14243,16845,Geçmiş 2 yıl trendi,XGBoost,16902,16845,4
+2027,16,Bursa,10294,12633,13540,13719,10294,12146,Geçmiş 2 yıl trendi,XGBoost,12633,12146,5
+2027,31,Hatay,7987,11804,10397,10213,7987,9323,Geçmiş 2 yıl trendi,XGBoost,11804,9323,6
+2027,41,Kocaeli,7825,11284,9978,9903,7825,9142,Geçmiş 2 yıl trendi,XGBoost,11284,9142,7
+2027,42,Konya,9298,11072,11989,12075,9298,10822,Geçmiş 2 yıl trendi,XGBoost,11072,10822,8
+2027,33,Mersin,8646,9404,11522,11733,8646,10380,Geçmiş 2 yıl trendi,XGBoost,9404,10380,9
+2027,27,Gaziantep,6532,8473,8389,8395,6532,7612,Geçmiş 2 yıl trendi,XGBoost,8473,7612,10
+2027,45,Manisa,6528,8322,8365,8226,6528,7650,Geçmiş 2 yıl trendi,XGBoost,8322,7650,11
+2027,48,Muğla,7193,8051,9489,9717,7193,8634,Geçmiş 2 yıl trendi,XGBoost,8051,8634,12
+2027,1,Adana,6766,7630,8972,9157,6766,8153,Geçmiş 2 yıl trendi,XGBoost,7630,8153,13
+2027,9,Aydın,6035,7267,7770,7739,6035,7030,Geçmiş 2 yıl trendi,XGBoost,7267,7030,14
+2027,55,Samsun,5621,7252,7207,7242,5621,6614,Geçmiş 2 yıl trendi,XGBoost,7252,6614,15
+2027,10,Balıkesir,5713,6589,7265,7406,5713,6724,Geçmiş 2 yıl trendi,XGBoost,6589,6724,16
+2027,20,Denizli,4623,5748,6055,6217,4623,5532,Geçmiş 2 yıl trendi,XGBoost,5748,5532,17
+2027,38,Kayseri,5246,5711,6808,7060,5246,6204,Geçmiş 2 yıl trendi,XGBoost,5711,6204,18
+2027,46,Kahramanmaraş,4487,5642,5748,6088,4487,5378,Geçmiş 2 yıl trendi,XGBoost,5642,5378,19
+2027,54,Sakarya,4373,5460,5530,5529,4373,5087,Geçmiş 2 yıl trendi,XGBoost,5460,5087,20
+2027,59,Tekirdağ,3972,4837,5156,5276,3972,4757,Geçmiş 2 yıl trendi,XGBoost,4837,4757,21
+2027,21,Diyarbakır,3696,4284,4695,4905,3696,4337,Geçmiş 2 yıl trendi,XGBoost,4284,4337,22
+2027,80,Osmaniye,3255,4091,4163,4151,3255,3848,Geçmiş 2 yıl trendi,XGBoost,4091,3848,23
+2027,63,Şanlıurfa,4396,4087,5676,5923,4396,5177,Geçmiş 2 yıl trendi,XGBoost,4087,5177,24
+2027,52,Ordu,2919,3800,3755,3738,2919,3453,Geçmiş 2 yıl trendi,XGBoost,3800,3453,25
+2027,26,Eskişehir,3178,3778,4132,4186,3178,3792,Geçmiş 2 yıl trendi,XGBoost,3778,3792,26
+2027,61,Trabzon,2540,3489,3256,3223,2540,2988,Geçmiş 2 yıl trendi,XGBoost,3489,2988,27
+2027,3,Afyonkarahisar,2869,3414,3492,3698,2869,3284,Geçmiş 2 yıl trendi,XGBoost,3414,3284,28
+2027,44,Malatya,2610,3296,3330,3489,2610,3150,Geçmiş 2 yıl trendi,XGBoost,3296,3150,29
+2027,60,Tokat,2629,3226,3334,3420,2629,3090,Geçmiş 2 yıl trendi,XGBoost,3226,3090,30
+2027,2,Adıyaman,2235,3105,2871,2940,2235,2681,Geçmiş 2 yıl trendi,XGBoost,3105,2681,31
+2027,19,Çorum,2444,3087,3024,3020,2444,2779,Geçmiş 2 yıl trendi,XGBoost,3087,2779,32
+2027,43,Kütahya,2131,3012,2627,2637,2131,2426,Geçmiş 2 yıl trendi,XGBoost,3012,2426,33
+2027,32,Isparta,2167,2848,2803,2872,2167,2587,Geçmiş 2 yıl trendi,XGBoost,2848,2587,34
+2027,17,Çanakkale,2498,2754,3154,3249,2498,2949,Geçmiş 2 yıl trendi,XGBoost,2754,2949,35
+2027,58,Sivas,2127,2504,2564,2688,2127,2424,Geçmiş 2 yıl trendi,XGBoost,2504,2424,36
+2027,65,Van,2039,2460,2589,2705,2039,2396,Geçmiş 2 yıl trendi,XGBoost,2460,2396,37
+2027,67,Zonguldak,1887,2265,2470,2546,1887,2262,Geçmiş 2 yıl trendi,XGBoost,2265,2262,38
+2027,72,Batman,1573,2211,1935,1962,1573,1783,Geçmiş 2 yıl trendi,XGBoost,2211,1783,39
+2027,5,Amasya,1699,2173,2122,2172,1699,1995,Geçmiş 2 yıl trendi,XGBoost,2173,1995,40
+2027,47,Mardin,1736,2141,2140,2234,1736,2005,Geçmiş 2 yıl trendi,XGBoost,2141,2005,41
+2027,77,Yalova,1485,2022,1895,1871,1485,1742,Geçmiş 2 yıl trendi,XGBoost,2022,1742,42
+2027,25,Erzurum,1671,2020,2050,2147,1671,1913,Geçmiş 2 yıl trendi,XGBoost,2020,1913,43
+2027,51,Niğde,1584,2009,1987,2011,1584,1847,Geçmiş 2 yıl trendi,XGBoost,2009,1847,44
+2027,64,Uşak,1562,1968,1997,2052,1562,1874,Geçmiş 2 yıl trendi,XGBoost,1968,1874,45
+2027,50,Nevşehir,1676,1945,2108,2161,1676,1957,Geçmiş 2 yıl trendi,XGBoost,1945,1957,46
+2027,81,Düzce,1549,1695,1974,2028,1549,1846,Geçmiş 2 yıl trendi,XGBoost,1695,1846,47
+2027,23,Elazığ,1476,1661,1850,1953,1476,1719,Geçmiş 2 yıl trendi,XGBoost,1661,1719,48
+2027,15,Burdur,1467,1649,1857,1946,1467,1741,Geçmiş 2 yıl trendi,XGBoost,1649,1741,49
+2027,68,Aksaray,1593,1590,1997,2139,1593,1868,Geçmiş 2 yıl trendi,XGBoost,1590,1868,50
+2027,28,Giresun,1280,1573,1614,1632,1280,1484,Geçmiş 2 yıl trendi,XGBoost,1573,1484,51
+2027,71,Kırıkkale,1242,1567,1564,1586,1242,1439,Geçmiş 2 yıl trendi,XGBoost,1567,1439,52
+2027,66,Yozgat,1390,1561,1666,1704,1390,1550,Geçmiş 2 yıl trendi,XGBoost,1561,1550,53
+2027,22,Edirne,1279,1433,1627,1700,1279,1534,Geçmiş 2 yıl trendi,XGBoost,1433,1534,54
+2027,53,Rize,1151,1427,1474,1514,1151,1371,Geçmiş 2 yıl trendi,XGBoost,1427,1371,55
+2027,70,Karaman,1186,1373,1541,1566,1186,1423,Geçmiş 2 yıl trendi,XGBoost,1373,1423,56
+2027,14,Bolu,1117,1372,1356,1419,1117,1277,Geçmiş 2 yıl trendi,XGBoost,1372,1277,57
+2027,37,Kastamonu,1213,1353,1486,1555,1213,1386,Geçmiş 2 yıl trendi,XGBoost,1353,1386,58
+2027,78,Karabük,992,1309,1270,1300,992,1181,Geçmiş 2 yıl trendi,XGBoost,1309,1181,59
+2027,73,Şırnak,990,1302,1230,1282,990,1164,Geçmiş 2 yıl trendi,XGBoost,1302,1164,60
+2027,39,Kırklareli,1166,1283,1431,1480,1166,1341,Geçmiş 2 yıl trendi,XGBoost,1283,1341,61
+2027,4,Ağrı,947,1271,1054,1096,947,1006,Geçmiş 2 yıl trendi,XGBoost,1271,1006,62
+2027,11,Bilecik,1026,1225,1288,1335,1026,1201,Geçmiş 2 yıl trendi,XGBoost,1225,1201,63
+2027,24,Erzincan,1099,1188,1369,1417,1099,1277,Geçmiş 2 yıl trendi,XGBoost,1188,1277,64
+2027,57,Sinop,919,1171,1126,1134,919,1049,Geçmiş 2 yıl trendi,XGBoost,1171,1049,65
+2027,56,Siirt,831,1160,1099,1112,831,1022,Geçmiş 2 yıl trendi,XGBoost,1160,1022,66
+2027,40,Kırşehir,898,1125,1139,1205,898,1072,Geçmiş 2 yıl trendi,XGBoost,1125,1072,67
+2027,18,Çankırı,853,1020,1008,1051,853,966,Geçmiş 2 yıl trendi,XGBoost,1020,966,68
+2027,13,Bitlis,782,991,897,948,782,855,Geçmiş 2 yıl trendi,XGBoost,991,855,69
+2027,12,Bingöl,821,963,952,998,821,900,Geçmiş 2 yıl trendi,XGBoost,963,900,70
+2027,76,Iğdır,520,813,663,678,520,628,Geçmiş 2 yıl trendi,XGBoost,813,628,71
+2027,36,Kars,572,796,680,687,572,639,Geçmiş 2 yıl trendi,XGBoost,796,639,72
+2027,74,Bartın,657,715,822,889,657,768,Geçmiş 2 yıl trendi,XGBoost,715,768,73
+2027,49,Muş,545,624,631,654,545,592,Geçmiş 2 yıl trendi,XGBoost,624,592,74
+2027,79,Kilis,706,547,975,975,706,892,Geçmiş 2 yıl trendi,XGBoost,547,892,75
+2027,29,Gümüşhane,423,474,489,511,423,452,Geçmiş 2 yıl trendi,XGBoost,474,452,76
+2027,30,Hakkari,318,386,384,394,318,360,Geçmiş 2 yıl trendi,XGBoost,386,360,77
+2027,62,Tunceli,253,323,287,297,253,266,Geçmiş 2 yıl trendi,XGBoost,323,266,78
+2027,8,Artvin,340,313,410,441,340,385,Geçmiş 2 yıl trendi,XGBoost,313,385,79
+2027,69,Bayburt,233,281,276,268,233,243,Geçmiş 2 yıl trendi,XGBoost,281,243,80
+2027,75,Ardahan,169,164,182,188,169,173,Geçmiş 2 yıl trendi,XGBoost,164,173,81

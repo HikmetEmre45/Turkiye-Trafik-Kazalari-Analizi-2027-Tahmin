@@ -1,0 +1,325 @@
+﻿plaka,il,yerlesim_yeri,referans_yil,hedef_yil,2025_gercek_kaza,model,tahmin_kaza,secilen_ml,en_iyi_dogrulama
+1,Adana,Yerleşim Yeri,2025,2026,6043,Random Forest,6897,True,False
+1,Adana,Yerleşim Yeri Dışı,2025,2026,723,Random Forest,623,True,False
+2,Adıyaman,Yerleşim Yeri,2025,2026,1830,Random Forest,2107,True,False
+2,Adıyaman,Yerleşim Yeri Dışı,2025,2026,405,Random Forest,324,True,False
+3,Afyonkarahisar,Yerleşim Yeri,2025,2026,2138,Random Forest,2438,True,False
+3,Afyonkarahisar,Yerleşim Yeri Dışı,2025,2026,731,Random Forest,630,True,False
+4,Ağrı,Yerleşim Yeri,2025,2026,640,Random Forest,728,True,False
+4,Ağrı,Yerleşim Yeri Dışı,2025,2026,307,Random Forest,241,True,False
+5,Amasya,Yerleşim Yeri,2025,2026,1326,Random Forest,1531,True,False
+5,Amasya,Yerleşim Yeri Dışı,2025,2026,373,Random Forest,301,True,False
+6,Ankara,Yerleşim Yeri,2025,2026,15550,Random Forest,17793,True,False
+6,Ankara,Yerleşim Yeri Dışı,2025,2026,1998,Random Forest,1697,True,False
+7,Antalya,Yerleşim Yeri,2025,2026,13027,Random Forest,14865,True,False
+7,Antalya,Yerleşim Yeri Dışı,2025,2026,1216,Random Forest,1040,True,False
+8,Artvin,Yerleşim Yeri,2025,2026,219,Random Forest,260,True,False
+8,Artvin,Yerleşim Yeri Dışı,2025,2026,121,Random Forest,103,True,False
+9,Aydın,Yerleşim Yeri,2025,2026,5324,Random Forest,6054,True,False
+9,Aydın,Yerleşim Yeri Dışı,2025,2026,711,Random Forest,603,True,False
+10,Balıkesir,Yerleşim Yeri,2025,2026,4531,Random Forest,5217,True,False
+10,Balıkesir,Yerleşim Yeri Dışı,2025,2026,1182,Random Forest,1000,True,False
+11,Bilecik,Yerleşim Yeri,2025,2026,769,Random Forest,892,True,False
+11,Bilecik,Yerleşim Yeri Dışı,2025,2026,257,Random Forest,219,True,False
+12,Bingöl,Yerleşim Yeri,2025,2026,614,Random Forest,690,True,False
+12,Bingöl,Yerleşim Yeri Dışı,2025,2026,207,Random Forest,166,True,False
+13,Bitlis,Yerleşim Yeri,2025,2026,544,Random Forest,615,True,False
+13,Bitlis,Yerleşim Yeri Dışı,2025,2026,238,Random Forest,196,True,False
+14,Bolu,Yerleşim Yeri,2025,2026,767,Random Forest,891,True,False
+14,Bolu,Yerleşim Yeri Dışı,2025,2026,350,Random Forest,287,True,False
+15,Burdur,Yerleşim Yeri,2025,2026,1120,Random Forest,1291,True,False
+15,Burdur,Yerleşim Yeri Dışı,2025,2026,347,Random Forest,309,True,False
+16,Bursa,Yerleşim Yeri,2025,2026,9243,Random Forest,10571,True,False
+16,Bursa,Yerleşim Yeri Dışı,2025,2026,1051,Random Forest,890,True,False
+17,Çanakkale,Yerleşim Yeri,2025,2026,1925,Random Forest,2213,True,False
+17,Çanakkale,Yerleşim Yeri Dışı,2025,2026,573,Random Forest,484,True,False
+18,Çankırı,Yerleşim Yeri,2025,2026,536,Random Forest,623,True,False
+18,Çankırı,Yerleşim Yeri Dışı,2025,2026,317,Random Forest,267,True,False
+19,Çorum,Yerleşim Yeri,2025,2026,1907,Random Forest,2174,True,False
+19,Çorum,Yerleşim Yeri Dışı,2025,2026,537,Random Forest,453,True,False
+20,Denizli,Yerleşim Yeri,2025,2026,4093,Random Forest,4669,True,False
+20,Denizli,Yerleşim Yeri Dışı,2025,2026,530,Random Forest,456,True,False
+21,Diyarbakır,Yerleşim Yeri,2025,2026,3108,Random Forest,3560,True,False
+21,Diyarbakır,Yerleşim Yeri Dışı,2025,2026,588,Random Forest,499,True,False
+22,Edirne,Yerleşim Yeri,2025,2026,1041,Random Forest,1199,True,False
+22,Edirne,Yerleşim Yeri Dışı,2025,2026,238,Random Forest,206,True,False
+23,Elazığ,Yerleşim Yeri,2025,2026,1197,Random Forest,1366,True,False
+23,Elazığ,Yerleşim Yeri Dışı,2025,2026,279,Random Forest,237,True,False
+24,Erzincan,Yerleşim Yeri,2025,2026,816,Random Forest,944,True,False
+24,Erzincan,Yerleşim Yeri Dışı,2025,2026,283,Random Forest,243,True,False
+25,Erzurum,Yerleşim Yeri,2025,2026,1255,Random Forest,1433,True,False
+25,Erzurum,Yerleşim Yeri Dışı,2025,2026,416,Random Forest,341,True,False
+26,Eskişehir,Yerleşim Yeri,2025,2026,2840,Random Forest,3246,True,False
+26,Eskişehir,Yerleşim Yeri Dışı,2025,2026,338,Random Forest,292,True,False
+27,Gaziantep,Yerleşim Yeri,2025,2026,5747,Random Forest,6621,True,False
+27,Gaziantep,Yerleşim Yeri Dışı,2025,2026,785,Random Forest,671,True,False
+28,Giresun,Yerleşim Yeri,2025,2026,1048,Random Forest,1205,True,False
+28,Giresun,Yerleşim Yeri Dışı,2025,2026,232,Random Forest,187,True,False
+29,Gümüşhane,Yerleşim Yeri,2025,2026,248,Random Forest,291,True,False
+29,Gümüşhane,Yerleşim Yeri Dışı,2025,2026,175,Random Forest,140,True,False
+30,Hakkari,Yerleşim Yeri,2025,2026,260,Random Forest,278,True,False
+30,Hakkari,Yerleşim Yeri Dışı,2025,2026,58,Random Forest,55,True,False
+31,Hatay,Yerleşim Yeri,2025,2026,7273,Random Forest,8234,True,False
+31,Hatay,Yerleşim Yeri Dışı,2025,2026,714,Random Forest,605,True,False
+32,Isparta,Yerleşim Yeri,2025,2026,1865,Random Forest,2139,True,False
+32,Isparta,Yerleşim Yeri Dışı,2025,2026,302,Random Forest,257,True,False
+33,Mersin,Yerleşim Yeri,2025,2026,8077,Random Forest,9238,True,False
+33,Mersin,Yerleşim Yeri Dışı,2025,2026,569,Random Forest,489,True,False
+34,İstanbul,Yerleşim Yeri,2025,2026,36681,Random Forest,41250,True,False
+34,İstanbul,Yerleşim Yeri Dışı,2025,2026,2585,Random Forest,2209,True,False
+35,İzmir,Yerleşim Yeri,2025,2026,13840,Random Forest,15896,True,False
+35,İzmir,Yerleşim Yeri Dışı,2025,2026,1676,Random Forest,1426,True,False
+36,Kars,Yerleşim Yeri,2025,2026,393,Random Forest,448,True,False
+36,Kars,Yerleşim Yeri Dışı,2025,2026,179,Random Forest,140,True,False
+37,Kastamonu,Yerleşim Yeri,2025,2026,874,Random Forest,1009,True,False
+37,Kastamonu,Yerleşim Yeri Dışı,2025,2026,339,Random Forest,292,True,False
+38,Kayseri,Yerleşim Yeri,2025,2026,4573,Random Forest,5262,True,False
+38,Kayseri,Yerleşim Yeri Dışı,2025,2026,673,Random Forest,581,True,False
+39,Kırklareli,Yerleşim Yeri,2025,2026,830,Random Forest,953,True,False
+39,Kırklareli,Yerleşim Yeri Dışı,2025,2026,336,Random Forest,286,True,False
+40,Kırşehir,Yerleşim Yeri,2025,2026,757,Random Forest,870,True,False
+40,Kırşehir,Yerleşim Yeri Dışı,2025,2026,141,Random Forest,114,True,False
+41,Kocaeli,Yerleşim Yeri,2025,2026,6663,Random Forest,7612,True,False
+41,Kocaeli,Yerleşim Yeri Dışı,2025,2026,1162,Random Forest,958,True,False
+42,Konya,Yerleşim Yeri,2025,2026,8069,Random Forest,9177,True,False
+42,Konya,Yerleşim Yeri Dışı,2025,2026,1229,Random Forest,1048,True,False
+43,Kütahya,Yerleşim Yeri,2025,2026,1640,Random Forest,1847,True,False
+43,Kütahya,Yerleşim Yeri Dışı,2025,2026,491,Random Forest,414,True,False
+44,Malatya,Yerleşim Yeri,2025,2026,2267,Random Forest,2584,True,False
+44,Malatya,Yerleşim Yeri Dışı,2025,2026,343,Random Forest,304,True,False
+45,Manisa,Yerleşim Yeri,2025,2026,5580,Random Forest,6323,True,False
+45,Manisa,Yerleşim Yeri Dışı,2025,2026,948,Random Forest,823,True,False
+46,Kahramanmaraş,Yerleşim Yeri,2025,2026,3814,Random Forest,4400,True,False
+46,Kahramanmaraş,Yerleşim Yeri Dışı,2025,2026,673,Random Forest,545,True,False
+47,Mardin,Yerleşim Yeri,2025,2026,1300,Random Forest,1511,True,False
+47,Mardin,Yerleşim Yeri Dışı,2025,2026,436,Random Forest,357,True,False
+48,Muğla,Yerleşim Yeri,2025,2026,6404,Random Forest,7348,True,False
+48,Muğla,Yerleşim Yeri Dışı,2025,2026,789,Random Forest,663,True,False
+49,Muş,Yerleşim Yeri,2025,2026,426,Random Forest,475,True,False
+49,Muş,Yerleşim Yeri Dışı,2025,2026,119,Random Forest,107,True,False
+50,Nevşehir,Yerleşim Yeri,2025,2026,1349,Random Forest,1532,True,False
+50,Nevşehir,Yerleşim Yeri Dışı,2025,2026,327,Random Forest,271,True,False
+51,Niğde,Yerleşim Yeri,2025,2026,1277,Random Forest,1465,True,False
+51,Niğde,Yerleşim Yeri Dışı,2025,2026,307,Random Forest,254,True,False
+52,Ordu,Yerleşim Yeri,2025,2026,2642,Random Forest,2988,True,False
+52,Ordu,Yerleşim Yeri Dışı,2025,2026,277,Random Forest,233,True,False
+53,Rize,Yerleşim Yeri,2025,2026,931,Random Forest,1071,True,False
+53,Rize,Yerleşim Yeri Dışı,2025,2026,220,Random Forest,182,True,False
+54,Sakarya,Yerleşim Yeri,2025,2026,3602,Random Forest,4094,True,False
+54,Sakarya,Yerleşim Yeri Dışı,2025,2026,771,Random Forest,637,True,False
+55,Samsun,Yerleşim Yeri,2025,2026,4854,Random Forest,5562,True,False
+55,Samsun,Yerleşim Yeri Dışı,2025,2026,767,Random Forest,648,True,False
+56,Siirt,Yerleşim Yeri,2025,2026,732,Random Forest,835,True,False
+56,Siirt,Yerleşim Yeri Dışı,2025,2026,99,Random Forest,88,True,False
+57,Sinop,Yerleşim Yeri,2025,2026,700,Random Forest,799,True,False
+57,Sinop,Yerleşim Yeri Dışı,2025,2026,219,Random Forest,185,True,False
+58,Sivas,Yerleşim Yeri,2025,2026,1502,Random Forest,1733,True,False
+58,Sivas,Yerleşim Yeri Dışı,2025,2026,625,Random Forest,498,True,False
+59,Tekirdağ,Yerleşim Yeri,2025,2026,3403,Random Forest,3917,True,False
+59,Tekirdağ,Yerleşim Yeri Dışı,2025,2026,569,Random Forest,480,True,False
+60,Tokat,Yerleşim Yeri,2025,2026,2078,Random Forest,2401,True,False
+60,Tokat,Yerleşim Yeri Dışı,2025,2026,551,Random Forest,460,True,False
+61,Trabzon,Yerleşim Yeri,2025,2026,2234,Random Forest,2543,True,False
+61,Trabzon,Yerleşim Yeri Dışı,2025,2026,306,Random Forest,252,True,False
+62,Tunceli,Yerleşim Yeri,2025,2026,139,Random Forest,164,True,False
+62,Tunceli,Yerleşim Yeri Dışı,2025,2026,114,Random Forest,91,True,False
+63,Şanlıurfa,Yerleşim Yeri,2025,2026,3614,Random Forest,4138,True,False
+63,Şanlıurfa,Yerleşim Yeri Dışı,2025,2026,782,Random Forest,690,True,False
+64,Uşak,Yerleşim Yeri,2025,2026,1243,Random Forest,1434,True,False
+64,Uşak,Yerleşim Yeri Dışı,2025,2026,319,Random Forest,262,True,False
+65,Van,Yerleşim Yeri,2025,2026,1714,Random Forest,1963,True,False
+65,Van,Yerleşim Yeri Dışı,2025,2026,325,Random Forest,275,True,False
+66,Yozgat,Yerleşim Yeri,2025,2026,980,Random Forest,1123,True,False
+66,Yozgat,Yerleşim Yeri Dışı,2025,2026,410,Random Forest,345,True,False
+67,Zonguldak,Yerleşim Yeri,2025,2026,1682,Random Forest,1935,True,False
+67,Zonguldak,Yerleşim Yeri Dışı,2025,2026,205,Random Forest,175,True,False
+68,Aksaray,Yerleşim Yeri,2025,2026,1339,Random Forest,1529,True,False
+68,Aksaray,Yerleşim Yeri Dışı,2025,2026,254,Random Forest,213,True,False
+69,Bayburt,Yerleşim Yeri,2025,2026,161,Random Forest,179,True,False
+69,Bayburt,Yerleşim Yeri Dışı,2025,2026,72,Random Forest,60,True,False
+70,Karaman,Yerleşim Yeri,2025,2026,1057,Random Forest,1205,True,False
+70,Karaman,Yerleşim Yeri Dışı,2025,2026,129,Random Forest,113,True,False
+71,Kırıkkale,Yerleşim Yeri,2025,2026,1025,Random Forest,1177,True,False
+71,Kırıkkale,Yerleşim Yeri Dışı,2025,2026,217,Random Forest,182,True,False
+72,Batman,Yerleşim Yeri,2025,2026,1358,Random Forest,1542,True,False
+72,Batman,Yerleşim Yeri Dışı,2025,2026,215,Random Forest,174,True,False
+73,Şırnak,Yerleşim Yeri,2025,2026,748,Random Forest,864,True,False
+73,Şırnak,Yerleşim Yeri Dışı,2025,2026,242,Random Forest,192,True,False
+74,Bartın,Yerleşim Yeri,2025,2026,534,Random Forest,627,True,False
+74,Bartın,Yerleşim Yeri Dışı,2025,2026,123,Random Forest,107,True,False
+75,Ardahan,Yerleşim Yeri,2025,2026,83,Random Forest,96,True,False
+75,Ardahan,Yerleşim Yeri Dışı,2025,2026,86,Random Forest,71,True,False
+76,Iğdır,Yerleşim Yeri,2025,2026,445,Random Forest,501,True,False
+76,Iğdır,Yerleşim Yeri Dışı,2025,2026,75,Random Forest,60,True,False
+77,Yalova,Yerleşim Yeri,2025,2026,1310,Random Forest,1476,True,False
+77,Yalova,Yerleşim Yeri Dışı,2025,2026,175,Random Forest,144,True,False
+78,Karabük,Yerleşim Yeri,2025,2026,818,Random Forest,945,True,False
+78,Karabük,Yerleşim Yeri Dışı,2025,2026,174,Random Forest,147,True,False
+79,Kilis,Yerleşim Yeri,2025,2026,616,Random Forest,721,True,False
+79,Kilis,Yerleşim Yeri Dışı,2025,2026,90,Random Forest,80,True,False
+80,Osmaniye,Yerleşim Yeri,2025,2026,2807,Random Forest,3180,True,False
+80,Osmaniye,Yerleşim Yeri Dışı,2025,2026,448,Random Forest,386,True,False
+81,Düzce,Yerleşim Yeri,2025,2026,1264,Random Forest,1434,True,False
+81,Düzce,Yerleşim Yeri Dışı,2025,2026,285,Random Forest,251,True,False
+1,Adana,Yerleşim Yeri,2025,2027,6043,XGBoost,7479,True,False
+1,Adana,Yerleşim Yeri Dışı,2025,2027,723,XGBoost,674,True,False
+2,Adıyaman,Yerleşim Yeri,2025,2027,1830,XGBoost,2309,True,False
+2,Adıyaman,Yerleşim Yeri Dışı,2025,2027,405,XGBoost,372,True,False
+3,Afyonkarahisar,Yerleşim Yeri,2025,2027,2138,XGBoost,2611,True,False
+3,Afyonkarahisar,Yerleşim Yeri Dışı,2025,2027,731,XGBoost,673,True,False
+4,Ağrı,Yerleşim Yeri,2025,2027,640,XGBoost,741,True,False
+4,Ağrı,Yerleşim Yeri Dışı,2025,2027,307,XGBoost,265,True,False
+5,Amasya,Yerleşim Yeri,2025,2027,1326,XGBoost,1658,True,False
+5,Amasya,Yerleşim Yeri Dışı,2025,2027,373,XGBoost,337,True,False
+6,Ankara,Yerleşim Yeri,2025,2027,15550,XGBoost,18871,True,False
+6,Ankara,Yerleşim Yeri Dışı,2025,2027,1998,XGBoost,1846,True,False
+7,Antalya,Yerleşim Yeri,2025,2027,13027,XGBoost,15716,True,False
+7,Antalya,Yerleşim Yeri Dışı,2025,2027,1216,XGBoost,1129,True,False
+8,Artvin,Yerleşim Yeri,2025,2027,219,XGBoost,274,True,False
+8,Artvin,Yerleşim Yeri Dışı,2025,2027,121,XGBoost,111,True,False
+9,Aydın,Yerleşim Yeri,2025,2027,5324,XGBoost,6379,True,False
+9,Aydın,Yerleşim Yeri Dışı,2025,2027,711,XGBoost,651,True,False
+10,Balıkesir,Yerleşim Yeri,2025,2027,4531,XGBoost,5623,True,False
+10,Balıkesir,Yerleşim Yeri Dışı,2025,2027,1182,XGBoost,1101,True,False
+11,Bilecik,Yerleşim Yeri,2025,2027,769,XGBoost,971,True,False
+11,Bilecik,Yerleşim Yeri Dışı,2025,2027,257,XGBoost,230,True,False
+12,Bingöl,Yerleşim Yeri,2025,2027,614,XGBoost,724,True,False
+12,Bingöl,Yerleşim Yeri Dışı,2025,2027,207,XGBoost,176,True,False
+13,Bitlis,Yerleşim Yeri,2025,2027,544,XGBoost,645,True,False
+13,Bitlis,Yerleşim Yeri Dışı,2025,2027,238,XGBoost,210,True,False
+14,Bolu,Yerleşim Yeri,2025,2027,767,XGBoost,961,True,False
+14,Bolu,Yerleşim Yeri Dışı,2025,2027,350,XGBoost,316,True,False
+15,Burdur,Yerleşim Yeri,2025,2027,1120,XGBoost,1411,True,False
+15,Burdur,Yerleşim Yeri Dışı,2025,2027,347,XGBoost,330,True,False
+16,Bursa,Yerleşim Yeri,2025,2027,9243,XGBoost,11171,True,False
+16,Bursa,Yerleşim Yeri Dışı,2025,2027,1051,XGBoost,975,True,False
+17,Çanakkale,Yerleşim Yeri,2025,2027,1925,XGBoost,2413,True,False
+17,Çanakkale,Yerleşim Yeri Dışı,2025,2027,573,XGBoost,536,True,False
+18,Çankırı,Yerleşim Yeri,2025,2027,536,XGBoost,677,True,False
+18,Çankırı,Yerleşim Yeri Dışı,2025,2027,317,XGBoost,289,True,False
+19,Çorum,Yerleşim Yeri,2025,2027,1907,XGBoost,2289,True,False
+19,Çorum,Yerleşim Yeri Dışı,2025,2027,537,XGBoost,490,True,False
+20,Denizli,Yerleşim Yeri,2025,2027,4093,XGBoost,5041,True,False
+20,Denizli,Yerleşim Yeri Dışı,2025,2027,530,XGBoost,491,True,False
+21,Diyarbakır,Yerleşim Yeri,2025,2027,3108,XGBoost,3775,True,False
+21,Diyarbakır,Yerleşim Yeri Dışı,2025,2027,588,XGBoost,562,True,False
+22,Edirne,Yerleşim Yeri,2025,2027,1041,XGBoost,1304,True,False
+22,Edirne,Yerleşim Yeri Dışı,2025,2027,238,XGBoost,230,True,False
+23,Elazığ,Yerleşim Yeri,2025,2027,1197,XGBoost,1468,True,False
+23,Elazığ,Yerleşim Yeri Dışı,2025,2027,279,XGBoost,251,True,False
+24,Erzincan,Yerleşim Yeri,2025,2027,816,XGBoost,1027,True,False
+24,Erzincan,Yerleşim Yeri Dışı,2025,2027,283,XGBoost,250,True,False
+25,Erzurum,Yerleşim Yeri,2025,2027,1255,XGBoost,1530,True,False
+25,Erzurum,Yerleşim Yeri Dışı,2025,2027,416,XGBoost,383,True,False
+26,Eskişehir,Yerleşim Yeri,2025,2027,2840,XGBoost,3477,True,False
+26,Eskişehir,Yerleşim Yeri Dışı,2025,2027,338,XGBoost,315,True,False
+27,Gaziantep,Yerleşim Yeri,2025,2027,5747,XGBoost,6887,True,False
+27,Gaziantep,Yerleşim Yeri Dışı,2025,2027,785,XGBoost,725,True,False
+28,Giresun,Yerleşim Yeri,2025,2027,1048,XGBoost,1275,True,False
+28,Giresun,Yerleşim Yeri Dışı,2025,2027,232,XGBoost,209,True,False
+29,Gümüşhane,Yerleşim Yeri,2025,2027,248,XGBoost,298,True,False
+29,Gümüşhane,Yerleşim Yeri Dışı,2025,2027,175,XGBoost,154,True,False
+30,Hakkari,Yerleşim Yeri,2025,2027,260,XGBoost,293,True,False
+30,Hakkari,Yerleşim Yeri Dışı,2025,2027,58,XGBoost,67,True,False
+31,Hatay,Yerleşim Yeri,2025,2027,7273,XGBoost,8655,True,False
+31,Hatay,Yerleşim Yeri Dışı,2025,2027,714,XGBoost,668,True,False
+32,Isparta,Yerleşim Yeri,2025,2027,1865,XGBoost,2312,True,False
+32,Isparta,Yerleşim Yeri Dışı,2025,2027,302,XGBoost,275,True,False
+33,Mersin,Yerleşim Yeri,2025,2027,8077,XGBoost,9835,True,False
+33,Mersin,Yerleşim Yeri Dışı,2025,2027,569,XGBoost,545,True,False
+34,İstanbul,Yerleşim Yeri,2025,2027,36681,XGBoost,43659,True,False
+34,İstanbul,Yerleşim Yeri Dışı,2025,2027,2585,XGBoost,2558,True,False
+35,İzmir,Yerleşim Yeri,2025,2027,13840,XGBoost,16871,True,False
+35,İzmir,Yerleşim Yeri Dışı,2025,2027,1676,XGBoost,1573,True,False
+36,Kars,Yerleşim Yeri,2025,2027,393,XGBoost,479,True,False
+36,Kars,Yerleşim Yeri Dışı,2025,2027,179,XGBoost,160,True,False
+37,Kastamonu,Yerleşim Yeri,2025,2027,874,XGBoost,1068,True,False
+37,Kastamonu,Yerleşim Yeri Dışı,2025,2027,339,XGBoost,318,True,False
+38,Kayseri,Yerleşim Yeri,2025,2027,4573,XGBoost,5586,True,False
+38,Kayseri,Yerleşim Yeri Dışı,2025,2027,673,XGBoost,618,True,False
+39,Kırklareli,Yerleşim Yeri,2025,2027,830,XGBoost,1034,True,False
+39,Kırklareli,Yerleşim Yeri Dışı,2025,2027,336,XGBoost,307,True,False
+40,Kırşehir,Yerleşim Yeri,2025,2027,757,XGBoost,945,True,False
+40,Kırşehir,Yerleşim Yeri Dışı,2025,2027,141,XGBoost,127,True,False
+41,Kocaeli,Yerleşim Yeri,2025,2027,6663,XGBoost,8070,True,False
+41,Kocaeli,Yerleşim Yeri Dışı,2025,2027,1162,XGBoost,1072,True,False
+42,Konya,Yerleşim Yeri,2025,2027,8069,XGBoost,9689,True,False
+42,Konya,Yerleşim Yeri Dışı,2025,2027,1229,XGBoost,1133,True,False
+43,Kütahya,Yerleşim Yeri,2025,2027,1640,XGBoost,1974,True,False
+43,Kütahya,Yerleşim Yeri Dışı,2025,2027,491,XGBoost,452,True,False
+44,Malatya,Yerleşim Yeri,2025,2027,2267,XGBoost,2811,True,False
+44,Malatya,Yerleşim Yeri Dışı,2025,2027,343,XGBoost,339,True,False
+45,Manisa,Yerleşim Yeri,2025,2027,5580,XGBoost,6686,True,False
+45,Manisa,Yerleşim Yeri Dışı,2025,2027,948,XGBoost,964,True,False
+46,Kahramanmaraş,Yerleşim Yeri,2025,2027,3814,XGBoost,4763,True,False
+46,Kahramanmaraş,Yerleşim Yeri Dışı,2025,2027,673,XGBoost,615,True,False
+47,Mardin,Yerleşim Yeri,2025,2027,1300,XGBoost,1614,True,False
+47,Mardin,Yerleşim Yeri Dışı,2025,2027,436,XGBoost,391,True,False
+48,Muğla,Yerleşim Yeri,2025,2027,6404,XGBoost,7893,True,False
+48,Muğla,Yerleşim Yeri Dışı,2025,2027,789,XGBoost,741,True,False
+49,Muş,Yerleşim Yeri,2025,2027,426,XGBoost,490,True,False
+49,Muş,Yerleşim Yeri Dışı,2025,2027,119,XGBoost,102,True,False
+50,Nevşehir,Yerleşim Yeri,2025,2027,1349,XGBoost,1659,True,False
+50,Nevşehir,Yerleşim Yeri Dışı,2025,2027,327,XGBoost,298,True,False
+51,Niğde,Yerleşim Yeri,2025,2027,1277,XGBoost,1562,True,False
+51,Niğde,Yerleşim Yeri Dışı,2025,2027,307,XGBoost,285,True,False
+52,Ordu,Yerleşim Yeri,2025,2027,2642,XGBoost,3199,True,False
+52,Ordu,Yerleşim Yeri Dışı,2025,2027,277,XGBoost,254,True,False
+53,Rize,Yerleşim Yeri,2025,2027,931,XGBoost,1173,True,False
+53,Rize,Yerleşim Yeri Dışı,2025,2027,220,XGBoost,198,True,False
+54,Sakarya,Yerleşim Yeri,2025,2027,3602,XGBoost,4375,True,False
+54,Sakarya,Yerleşim Yeri Dışı,2025,2027,771,XGBoost,712,True,False
+55,Samsun,Yerleşim Yeri,2025,2027,4854,XGBoost,5907,True,False
+55,Samsun,Yerleşim Yeri Dışı,2025,2027,767,XGBoost,707,True,False
+56,Siirt,Yerleşim Yeri,2025,2027,732,XGBoost,924,True,False
+56,Siirt,Yerleşim Yeri Dışı,2025,2027,99,XGBoost,98,True,False
+57,Sinop,Yerleşim Yeri,2025,2027,700,XGBoost,857,True,False
+57,Sinop,Yerleşim Yeri Dışı,2025,2027,219,XGBoost,192,True,False
+58,Sivas,Yerleşim Yeri,2025,2027,1502,XGBoost,1875,True,False
+58,Sivas,Yerleşim Yeri Dışı,2025,2027,625,XGBoost,549,True,False
+59,Tekirdağ,Yerleşim Yeri,2025,2027,3403,XGBoost,4228,True,False
+59,Tekirdağ,Yerleşim Yeri Dışı,2025,2027,569,XGBoost,529,True,False
+60,Tokat,Yerleşim Yeri,2025,2027,2078,XGBoost,2591,True,False
+60,Tokat,Yerleşim Yeri Dışı,2025,2027,551,XGBoost,499,True,False
+61,Trabzon,Yerleşim Yeri,2025,2027,2234,XGBoost,2715,True,False
+61,Trabzon,Yerleşim Yeri Dışı,2025,2027,306,XGBoost,273,True,False
+62,Tunceli,Yerleşim Yeri,2025,2027,139,XGBoost,168,True,False
+62,Tunceli,Yerleşim Yeri Dışı,2025,2027,114,XGBoost,98,True,False
+63,Şanlıurfa,Yerleşim Yeri,2025,2027,3614,XGBoost,4432,True,False
+63,Şanlıurfa,Yerleşim Yeri Dışı,2025,2027,782,XGBoost,745,True,False
+64,Uşak,Yerleşim Yeri,2025,2027,1243,XGBoost,1586,True,False
+64,Uşak,Yerleşim Yeri Dışı,2025,2027,319,XGBoost,288,True,False
+65,Van,Yerleşim Yeri,2025,2027,1714,XGBoost,2097,True,False
+65,Van,Yerleşim Yeri Dışı,2025,2027,325,XGBoost,299,True,False
+66,Yozgat,Yerleşim Yeri,2025,2027,980,XGBoost,1178,True,False
+66,Yozgat,Yerleşim Yeri Dışı,2025,2027,410,XGBoost,372,True,False
+67,Zonguldak,Yerleşim Yeri,2025,2027,1682,XGBoost,2077,True,False
+67,Zonguldak,Yerleşim Yeri Dışı,2025,2027,205,XGBoost,185,True,False
+68,Aksaray,Yerleşim Yeri,2025,2027,1339,XGBoost,1634,True,False
+68,Aksaray,Yerleşim Yeri Dışı,2025,2027,254,XGBoost,234,True,False
+69,Bayburt,Yerleşim Yeri,2025,2027,161,XGBoost,176,True,False
+69,Bayburt,Yerleşim Yeri Dışı,2025,2027,72,XGBoost,67,True,False
+70,Karaman,Yerleşim Yeri,2025,2027,1057,XGBoost,1300,True,False
+70,Karaman,Yerleşim Yeri Dışı,2025,2027,129,XGBoost,123,True,False
+71,Kırıkkale,Yerleşim Yeri,2025,2027,1025,XGBoost,1246,True,False
+71,Kırıkkale,Yerleşim Yeri Dışı,2025,2027,217,XGBoost,193,True,False
+72,Batman,Yerleşim Yeri,2025,2027,1358,XGBoost,1596,True,False
+72,Batman,Yerleşim Yeri Dışı,2025,2027,215,XGBoost,187,True,False
+73,Şırnak,Yerleşim Yeri,2025,2027,748,XGBoost,948,True,False
+73,Şırnak,Yerleşim Yeri Dışı,2025,2027,242,XGBoost,216,True,False
+74,Bartın,Yerleşim Yeri,2025,2027,534,XGBoost,656,True,False
+74,Bartın,Yerleşim Yeri Dışı,2025,2027,123,XGBoost,112,True,False
+75,Ardahan,Yerleşim Yeri,2025,2027,83,XGBoost,99,True,False
+75,Ardahan,Yerleşim Yeri Dışı,2025,2027,86,XGBoost,74,True,False
+76,Iğdır,Yerleşim Yeri,2025,2027,445,XGBoost,556,True,False
+76,Iğdır,Yerleşim Yeri Dışı,2025,2027,75,XGBoost,72,True,False
+77,Yalova,Yerleşim Yeri,2025,2027,1310,XGBoost,1584,True,False
+77,Yalova,Yerleşim Yeri Dışı,2025,2027,175,XGBoost,158,True,False
+78,Karabük,Yerleşim Yeri,2025,2027,818,XGBoost,1024,True,False
+78,Karabük,Yerleşim Yeri Dışı,2025,2027,174,XGBoost,157,True,False
+79,Kilis,Yerleşim Yeri,2025,2027,616,XGBoost,807,True,False
+79,Kilis,Yerleşim Yeri Dışı,2025,2027,90,XGBoost,85,True,False
+80,Osmaniye,Yerleşim Yeri,2025,2027,2807,XGBoost,3439,True,False
+80,Osmaniye,Yerleşim Yeri Dışı,2025,2027,448,XGBoost,409,True,False
+81,Düzce,Yerleşim Yeri,2025,2027,1264,XGBoost,1572,True,False
+81,Düzce,Yerleşim Yeri Dışı,2025,2027,285,XGBoost,274,True,False
