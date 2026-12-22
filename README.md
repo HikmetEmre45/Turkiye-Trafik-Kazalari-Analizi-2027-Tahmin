@@ -6,7 +6,7 @@
 
 ## 🌐 İnteraktif Türkiye Trafik Kazaları Atlası
 
-**[Canlı uygulamayı aç — 81 ilde interaktif analiz](https://turkiye-trafik-kazalari-hikmet-emre.rustypineapple32.chatgpt.site)**
+**[Canlı uygulamayı aç — 81 ilde interaktif analiz](https://turkiye-trafik-atlasi-2027.vercel.app)**
 
 Haritada illeri seçin; yıl, bölge, yerleşim türü, kaza, ölü ve yaralı verilerini filtreleyin. 2027 senaryolarını karşılaştırın, 23 slaytı inceleyin ve CSV verilerini indirin.
 
@@ -123,6 +123,6 @@ Coğrafi bölge gruplaması il merkezlerinin bölge konumuna göredir; İBBS bö
 - [WHO Speed Management Manual](https://www.who.int/publications/m/item/speed-management--a-road-safety-manual-for-decision-makers-and-practitioners.-2nd-edition), [WHO Road Safety Global Plan](https://cdn.who.int/media/docs/default-source/documents/health-topics/road-traffic-injuries/global-plan-for-road-safety.pdf).
 - [KGM Kara Nokta Elkitabı](https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Trafik/UzmanRaporlari/Karanoktaelkitabi.pdf).
 - Harita geometrisi: [Görkem Güler / kaza-analiz-paneli](https://github.com/gorkemguler/kaza-analiz-paneli) (kaynak dosya ve [MIT lisansı](https://github.com/gorkemguler/kaza-analiz-paneli/blob/main/LICENSE)).
-- [Amblem ve sunum kaynakları](sunum/kaynak/KAYNAKLAR.md).
+- [Sunum kaynakları](sunum/kaynak/KAYNAKLAR.md).
 
-**Bağımsız öğrenci çalışmasıdır; resmî kurum raporu, onayı veya görevlendirmesi değildir.** Kurumsal amblemler ilgili kurumlara aittir. Analiz ve geliştirme süreçlerinde yapay zekâ araçlarından verimlilik amaçlı yararlanılmıştır.
+**Bağımsız öğrenci çalışmasıdır; resmî kurum raporu, onayı veya görevlendirmesi değildir.** Analiz ve geliştirme süreçlerinde yapay zekâ araçlarından verimlilik amaçlı yararlanılmıştır.
