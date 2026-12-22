@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+sunum/kaynak/gfx/
+sunum/kaynak/logos/
+sunum/kaynak/tr-iller.json
+sunum/kaynak/*.pptx

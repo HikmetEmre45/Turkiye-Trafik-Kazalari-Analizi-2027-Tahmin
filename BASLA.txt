@@ -1,0 +1,39 @@
+TÜRKİYE TRAFİK KAZALARI — MAKİNE ÖĞRENMESİ
+Hikmet Emre Gültekin
+
+1) ZIP'i çıkar. İçindeki klasörü VS Code ile aç.
+2) PowerShell'de sırayla çalıştır:
+   python -m pip install -r requirements.txt
+   python analiz.py
+   Python 3.11 / 3.12 önerilir. Jupyter kullanıyorsan Trafik_Kazalari_Makine_Ogrenmesi.ipynb dosyasını aç; hücreleri sırayla çalıştır.
+3) sonuclar/2027_81_il_kaza_tahminleri.csv bütün 81 il için beş yöntemin tahminini içerir.
+   sonuclar/05_tum_modeller_tahminler.csv 2026/27 için yerleşim içi ve dışı ayrı tahminleri içerir.
+   sonuclar/02_model_karsilastirma_il.csv il toplamı için MAE, RMSE, WAPE, R² değerlerini içerir.
+   sonuclar/grafikler/ 9 PNG grafiği içerir.
+
+VERİ VE YÖNTEM
+Kaynak: TÜİK MEDAS — https://biruni.tuik.gov.tr/medas/?kn=156&locale=tr
+2016–2025, 81 il, 2 yerleşim türü: 1.620 eksiksiz gözlem.
+Hedef, ölümlü veya yaralanmalı trafik kazası sayısıdır. Maddi hasarlı kazalar dahil değildir.
+Yerleşim yeri dışı, kırsal alanla birebir aynı idari tanım değildir.
+Geçmiş kaza, ölüm, yaralanma değerleri, geçmiş eğilim ve yerleşim türü kullanılır.
+Her ufukta 2023–24 zaman sıralı doğrulama; 2025 bağımsız test.
+2027 için 2025 sonu verilerinden doğrudan iki yıl ileriye tahmin üretilmiştir.
+2026 ve 2027 değerleri gerçekleşmiş değil, tahmindir.
+
+ÖNEMLİ BULGU
+2027 iki yıl ileri tıpkı geriye dönük doğrulama gibi değerlendirilmiştir.
+İki yıl ileri — 2023–24 doğrulama WAPE (%) / 2025 bağımsız test WAPE (%):
+Geçmiş 2 yıl trendi: 12,46 / 13,60
+Son gözlem: 23,27 / 18,90
+XGBoost: 33,83 / 21,67
+Gradient Boosting: 34,18 / 8,74
+Random Forest: 36,36 / 8,81
+
+Model seçimi 2025 testi üzerinden yeniden yapılmamıştır.
+Doğrulamada en iyi makine öğrenmesi: XGBoost; tüm yöntemler içinde basit 2 yıllık eğilim daha iyi.
+2025 testinde Gradient Boosting daha düşük hata gösterdi; bu tek yılın sonucudur.
+2027 Türkiye toplamı XGBoost senaryosu 339.220; basit eğilim referansı 362.200.
+2025 Manisa gerçek sayı 6.528; 2027 XGBoost tahmini 7.650, trend referansı 8.322.
+R² ve WAPE geçmiş performans ölçüleridir, 2027 için garanti değildir.
+Ham sayılar nüfus/araç-km'ye göre gerçek risk oranı değildir. Bu çalışma kaza yoğunluğu öngörür; kesin kaza yeri veya sayısı bildirmez.
