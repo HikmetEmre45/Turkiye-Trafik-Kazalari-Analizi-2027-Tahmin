@@ -1,0 +1,1621 @@
+﻿yil,plaka,il,yerlesim_yeri,olumlu_yaralanmali_kaza_sayisi,olu_sayisi,yarali_sayisi
+2016,1,Adana,Yerleşim Yeri,4332,133,6194
+2016,1,Adana,Yerleşim Yeri Dışı,931,78,1875
+2016,2,Adıyaman,Yerleşim Yeri,856,18,1289
+2016,2,Adıyaman,Yerleşim Yeri Dışı,403,36,1012
+2016,3,Afyonkarahisar,Yerleşim Yeri,1358,52,2265
+2016,3,Afyonkarahisar,Yerleşim Yeri Dışı,965,121,2062
+2016,4,Ağrı,Yerleşim Yeri,499,12,803
+2016,4,Ağrı,Yerleşim Yeri Dışı,340,37,821
+2016,5,Amasya,Yerleşim Yeri,634,16,932
+2016,5,Amasya,Yerleşim Yeri Dışı,451,35,1013
+2016,6,Ankara,Yerleşim Yeri,10115,232,15036
+2016,6,Ankara,Yerleşim Yeri Dışı,2072,155,4577
+2016,7,Antalya,Yerleşim Yeri,6293,195,8807
+2016,7,Antalya,Yerleşim Yeri Dışı,1322,122,2549
+2016,8,Artvin,Yerleşim Yeri,190,3,313
+2016,8,Artvin,Yerleşim Yeri Dışı,205,16,384
+2016,9,Aydın,Yerleşim Yeri,2776,77,3984
+2016,9,Aydın,Yerleşim Yeri Dışı,884,70,1659
+2016,10,Balıkesir,Yerleşim Yeri,2949,74,4127
+2016,10,Balıkesir,Yerleşim Yeri Dışı,1404,137,2632
+2016,11,Bilecik,Yerleşim Yeri,328,6,532
+2016,11,Bilecik,Yerleşim Yeri Dışı,246,17,493
+2016,12,Bingöl,Yerleşim Yeri,420,6,675
+2016,12,Bingöl,Yerleşim Yeri Dışı,234,23,616
+2016,13,Bitlis,Yerleşim Yeri,305,9,564
+2016,13,Bitlis,Yerleşim Yeri Dışı,265,21,663
+2016,14,Bolu,Yerleşim Yeri,477,9,861
+2016,14,Bolu,Yerleşim Yeri Dışı,565,40,1305
+2016,15,Burdur,Yerleşim Yeri,639,12,969
+2016,15,Burdur,Yerleşim Yeri Dışı,519,55,1123
+2016,16,Bursa,Yerleşim Yeri,5298,121,7537
+2016,16,Bursa,Yerleşim Yeri Dışı,1335,91,2722
+2016,17,Çanakkale,Yerleşim Yeri,996,35,1415
+2016,17,Çanakkale,Yerleşim Yeri Dışı,781,64,1541
+2016,18,Çankırı,Yerleşim Yeri,257,4,484
+2016,18,Çankırı,Yerleşim Yeri Dışı,388,41,950
+2016,19,Çorum,Yerleşim Yeri,1165,29,1799
+2016,19,Çorum,Yerleşim Yeri Dışı,712,78,1667
+2016,20,Denizli,Yerleşim Yeri,2681,67,3972
+2016,20,Denizli,Yerleşim Yeri Dışı,862,74,1654
+2016,21,Diyarbakır,Yerleşim Yeri,1439,21,2413
+2016,21,Diyarbakır,Yerleşim Yeri Dışı,794,41,1878
+2016,22,Edirne,Yerleşim Yeri,540,13,796
+2016,22,Edirne,Yerleşim Yeri Dışı,371,37,682
+2016,23,Elazığ,Yerleşim Yeri,1035,30,1549
+2016,23,Elazığ,Yerleşim Yeri Dışı,428,41,1050
+2016,24,Erzincan,Yerleşim Yeri,551,4,913
+2016,24,Erzincan,Yerleşim Yeri Dışı,357,23,860
+2016,25,Erzurum,Yerleşim Yeri,844,30,1446
+2016,25,Erzurum,Yerleşim Yeri Dışı,616,54,1470
+2016,26,Eskişehir,Yerleşim Yeri,1666,42,2365
+2016,26,Eskişehir,Yerleşim Yeri Dışı,550,36,1292
+2016,27,Gaziantep,Yerleşim Yeri,2883,31,4313
+2016,27,Gaziantep,Yerleşim Yeri Dışı,905,58,1899
+2016,28,Giresun,Yerleşim Yeri,750,13,1090
+2016,28,Giresun,Yerleşim Yeri Dışı,344,29,803
+2016,29,Gümüşhane,Yerleşim Yeri,186,5,280
+2016,29,Gümüşhane,Yerleşim Yeri Dışı,265,15,592
+2016,30,Hakkari,Yerleşim Yeri,78,7,158
+2016,30,Hakkari,Yerleşim Yeri Dışı,36,5,130
+2016,31,Hatay,Yerleşim Yeri,3333,99,4764
+2016,31,Hatay,Yerleşim Yeri Dışı,718,67,1426
+2016,32,Isparta,Yerleşim Yeri,1177,16,1754
+2016,32,Isparta,Yerleşim Yeri Dışı,454,39,988
+2016,33,Mersin,Yerleşim Yeri,5392,168,7662
+2016,33,Mersin,Yerleşim Yeri Dışı,953,88,1790
+2016,34,İstanbul,Yerleşim Yeri,14015,442,19153
+2016,34,İstanbul,Yerleşim Yeri Dışı,2087,109,3526
+2016,35,İzmir,Yerleşim Yeri,8980,188,11688
+2016,35,İzmir,Yerleşim Yeri Dışı,1922,145,3387
+2016,36,Kars,Yerleşim Yeri,220,6,339
+2016,36,Kars,Yerleşim Yeri Dışı,253,20,532
+2016,37,Kastamonu,Yerleşim Yeri,581,21,992
+2016,37,Kastamonu,Yerleşim Yeri Dışı,485,60,1111
+2016,38,Kayseri,Yerleşim Yeri,3015,73,4708
+2016,38,Kayseri,Yerleşim Yeri Dışı,803,51,2064
+2016,39,Kırklareli,Yerleşim Yeri,536,11,808
+2016,39,Kırklareli,Yerleşim Yeri Dışı,358,19,694
+2016,40,Kırşehir,Yerleşim Yeri,432,14,765
+2016,40,Kırşehir,Yerleşim Yeri Dışı,296,22,773
+2016,41,Kocaeli,Yerleşim Yeri,3833,77,5955
+2016,41,Kocaeli,Yerleşim Yeri Dışı,702,49,1483
+2016,42,Konya,Yerleşim Yeri,5866,179,8614
+2016,42,Konya,Yerleşim Yeri Dışı,1619,154,3749
+2016,43,Kütahya,Yerleşim Yeri,829,27,1338
+2016,43,Kütahya,Yerleşim Yeri Dışı,630,59,1319
+2016,44,Malatya,Yerleşim Yeri,1100,35,1746
+2016,44,Malatya,Yerleşim Yeri Dışı,531,42,1236
+2016,45,Manisa,Yerleşim Yeri,3326,109,4908
+2016,45,Manisa,Yerleşim Yeri Dışı,1349,130,2716
+2016,46,Kahramanmaraş,Yerleşim Yeri,2055,52,3289
+2016,46,Kahramanmaraş,Yerleşim Yeri Dışı,701,43,1640
+2016,47,Mardin,Yerleşim Yeri,519,13,808
+2016,47,Mardin,Yerleşim Yeri Dışı,380,20,772
+2016,48,Muğla,Yerleşim Yeri,3568,91,4968
+2016,48,Muğla,Yerleşim Yeri Dışı,901,68,1561
+2016,49,Muş,Yerleşim Yeri,266,6,500
+2016,49,Muş,Yerleşim Yeri Dışı,219,10,595
+2016,50,Nevşehir,Yerleşim Yeri,629,20,957
+2016,50,Nevşehir,Yerleşim Yeri Dışı,302,30,681
+2016,51,Niğde,Yerleşim Yeri,757,22,1139
+2016,51,Niğde,Yerleşim Yeri Dışı,300,33,671
+2016,52,Ordu,Yerleşim Yeri,1229,15,1939
+2016,52,Ordu,Yerleşim Yeri Dışı,315,21,671
+2016,53,Rize,Yerleşim Yeri,588,13,843
+2016,53,Rize,Yerleşim Yeri Dışı,299,19,591
+2016,54,Sakarya,Yerleşim Yeri,2505,36,3702
+2016,54,Sakarya,Yerleşim Yeri Dışı,739,41,1568
+2016,55,Samsun,Yerleşim Yeri,2942,79,4404
+2016,55,Samsun,Yerleşim Yeri Dışı,726,73,1720
+2016,56,Siirt,Yerleşim Yeri,334,2,448
+2016,56,Siirt,Yerleşim Yeri Dışı,169,9,428
+2016,57,Sinop,Yerleşim Yeri,345,14,542
+2016,57,Sinop,Yerleşim Yeri Dışı,222,31,464
+2016,58,Sivas,Yerleşim Yeri,990,27,1714
+2016,58,Sivas,Yerleşim Yeri Dışı,721,69,1821
+2016,59,Tekirdağ,Yerleşim Yeri,1491,47,2253
+2016,59,Tekirdağ,Yerleşim Yeri Dışı,711,72,1460
+2016,60,Tokat,Yerleşim Yeri,1195,27,1736
+2016,60,Tokat,Yerleşim Yeri Dışı,592,56,1316
+2016,61,Trabzon,Yerleşim Yeri,1297,33,2000
+2016,61,Trabzon,Yerleşim Yeri Dışı,516,35,1037
+2016,62,Tunceli,Yerleşim Yeri,71,1,132
+2016,62,Tunceli,Yerleşim Yeri Dışı,51,4,110
+2016,63,Şanlıurfa,Yerleşim Yeri,1637,26,2637
+2016,63,Şanlıurfa,Yerleşim Yeri Dışı,994,65,2521
+2016,64,Uşak,Yerleşim Yeri,943,16,1436
+2016,64,Uşak,Yerleşim Yeri Dışı,360,19,830
+2016,65,Van,Yerleşim Yeri,1073,30,1766
+2016,65,Van,Yerleşim Yeri Dışı,341,32,957
+2016,66,Yozgat,Yerleşim Yeri,698,14,1312
+2016,66,Yozgat,Yerleşim Yeri Dışı,581,52,1511
+2016,67,Zonguldak,Yerleşim Yeri,781,18,1194
+2016,67,Zonguldak,Yerleşim Yeri Dışı,351,30,711
+2016,68,Aksaray,Yerleşim Yeri,1041,16,1694
+2016,68,Aksaray,Yerleşim Yeri Dışı,406,28,959
+2016,69,Bayburt,Yerleşim Yeri,110,3,180
+2016,69,Bayburt,Yerleşim Yeri Dışı,135,10,301
+2016,70,Karaman,Yerleşim Yeri,730,11,1101
+2016,70,Karaman,Yerleşim Yeri Dışı,175,18,388
+2016,71,Kırıkkale,Yerleşim Yeri,681,9,1163
+2016,71,Kırıkkale,Yerleşim Yeri Dışı,373,23,888
+2016,72,Batman,Yerleşim Yeri,467,5,835
+2016,72,Batman,Yerleşim Yeri Dışı,191,5,503
+2016,73,Şırnak,Yerleşim Yeri,276,9,401
+2016,73,Şırnak,Yerleşim Yeri Dışı,173,9,328
+2016,74,Bartın,Yerleşim Yeri,372,11,562
+2016,74,Bartın,Yerleşim Yeri Dışı,161,5,324
+2016,75,Ardahan,Yerleşim Yeri,101,3,173
+2016,75,Ardahan,Yerleşim Yeri Dışı,142,12,327
+2016,76,Iğdır,Yerleşim Yeri,185,4,267
+2016,76,Iğdır,Yerleşim Yeri Dışı,112,9,256
+2016,77,Yalova,Yerleşim Yeri,462,4,637
+2016,77,Yalova,Yerleşim Yeri Dışı,248,13,397
+2016,78,Karabük,Yerleşim Yeri,388,16,620
+2016,78,Karabük,Yerleşim Yeri Dışı,219,21,565
+2016,79,Kilis,Yerleşim Yeri,452,2,623
+2016,79,Kilis,Yerleşim Yeri Dışı,98,9,188
+2016,80,Osmaniye,Yerleşim Yeri,1554,43,2158
+2016,80,Osmaniye,Yerleşim Yeri Dışı,376,39,747
+2016,81,Düzce,Yerleşim Yeri,809,18,1251
+2016,81,Düzce,Yerleşim Yeri Dışı,402,36,778
+2017,1,Adana,Yerleşim Yeri,3972,107,5582
+2017,1,Adana,Yerleşim Yeri Dışı,911,93,1917
+2017,2,Adıyaman,Yerleşim Yeri,830,16,1240
+2017,2,Adıyaman,Yerleşim Yeri Dışı,422,35,1028
+2017,3,Afyonkarahisar,Yerleşim Yeri,1299,58,2181
+2017,3,Afyonkarahisar,Yerleşim Yeri Dışı,938,96,2083
+2017,4,Ağrı,Yerleşim Yeri,453,18,714
+2017,4,Ağrı,Yerleşim Yeri Dışı,373,39,880
+2017,5,Amasya,Yerleşim Yeri,711,15,1149
+2017,5,Amasya,Yerleşim Yeri Dışı,415,46,968
+2017,6,Ankara,Yerleşim Yeri,10263,226,15039
+2017,6,Ankara,Yerleşim Yeri Dışı,2095,165,4498
+2017,7,Antalya,Yerleşim Yeri,6404,233,9155
+2017,7,Antalya,Yerleşim Yeri Dışı,1252,113,2471
+2017,8,Artvin,Yerleşim Yeri,245,13,371
+2017,8,Artvin,Yerleşim Yeri Dışı,203,29,408
+2017,9,Aydın,Yerleşim Yeri,2694,63,3714
+2017,9,Aydın,Yerleşim Yeri Dışı,880,84,1622
+2017,10,Balıkesir,Yerleşim Yeri,2756,52,3824
+2017,10,Balıkesir,Yerleşim Yeri Dışı,1426,91,2781
+2017,11,Bilecik,Yerleşim Yeri,401,6,633
+2017,11,Bilecik,Yerleşim Yeri Dışı,263,20,538
+2017,12,Bingöl,Yerleşim Yeri,392,3,647
+2017,12,Bingöl,Yerleşim Yeri Dışı,193,6,476
+2017,13,Bitlis,Yerleşim Yeri,294,9,548
+2017,13,Bitlis,Yerleşim Yeri Dışı,303,18,750
+2017,14,Bolu,Yerleşim Yeri,459,11,740
+2017,14,Bolu,Yerleşim Yeri Dışı,471,50,1107
+2017,15,Burdur,Yerleşim Yeri,691,22,1072
+2017,15,Burdur,Yerleşim Yeri Dışı,555,52,1157
+2017,16,Bursa,Yerleşim Yeri,5177,99,7272
+2017,16,Bursa,Yerleşim Yeri Dışı,1303,114,2682
+2017,17,Çanakkale,Yerleşim Yeri,914,21,1285
+2017,17,Çanakkale,Yerleşim Yeri Dışı,655,52,1191
+2017,18,Çankırı,Yerleşim Yeri,225,4,382
+2017,18,Çankırı,Yerleşim Yeri Dışı,339,26,782
+2017,19,Çorum,Yerleşim Yeri,1108,35,1774
+2017,19,Çorum,Yerleşim Yeri Dışı,758,49,1884
+2017,20,Denizli,Yerleşim Yeri,2579,86,3800
+2017,20,Denizli,Yerleşim Yeri Dışı,810,87,1550
+2017,21,Diyarbakır,Yerleşim Yeri,1582,29,2565
+2017,21,Diyarbakır,Yerleşim Yeri Dışı,808,49,2034
+2017,22,Edirne,Yerleşim Yeri,583,18,832
+2017,22,Edirne,Yerleşim Yeri Dışı,355,30,648
+2017,23,Elazığ,Yerleşim Yeri,1049,30,1545
+2017,23,Elazığ,Yerleşim Yeri Dışı,399,52,966
+2017,24,Erzincan,Yerleşim Yeri,544,6,901
+2017,24,Erzincan,Yerleşim Yeri Dışı,341,40,763
+2017,25,Erzurum,Yerleşim Yeri,950,33,1613
+2017,25,Erzurum,Yerleşim Yeri Dışı,649,55,1583
+2017,26,Eskişehir,Yerleşim Yeri,1569,50,2317
+2017,26,Eskişehir,Yerleşim Yeri Dışı,575,69,1314
+2017,27,Gaziantep,Yerleşim Yeri,2692,58,4009
+2017,27,Gaziantep,Yerleşim Yeri Dışı,820,78,1852
+2017,28,Giresun,Yerleşim Yeri,736,13,1278
+2017,28,Giresun,Yerleşim Yeri Dışı,362,21,793
+2017,29,Gümüşhane,Yerleşim Yeri,160,5,259
+2017,29,Gümüşhane,Yerleşim Yeri Dışı,215,8,476
+2017,30,Hakkari,Yerleşim Yeri,118,1,197
+2017,30,Hakkari,Yerleşim Yeri Dışı,73,5,238
+2017,31,Hatay,Yerleşim Yeri,3227,96,4719
+2017,31,Hatay,Yerleşim Yeri Dışı,717,66,1461
+2017,32,Isparta,Yerleşim Yeri,1070,36,1558
+2017,32,Isparta,Yerleşim Yeri Dışı,411,33,891
+2017,33,Mersin,Yerleşim Yeri,5140,145,7239
+2017,33,Mersin,Yerleşim Yeri Dışı,956,77,1823
+2017,34,İstanbul,Yerleşim Yeri,13313,417,18171
+2017,34,İstanbul,Yerleşim Yeri Dışı,2184,127,3536
+2017,35,İzmir,Yerleşim Yeri,8428,187,10942
+2017,35,İzmir,Yerleşim Yeri Dışı,1948,145,3366
+2017,36,Kars,Yerleşim Yeri,211,10,332
+2017,36,Kars,Yerleşim Yeri Dışı,300,24,653
+2017,37,Kastamonu,Yerleşim Yeri,533,14,910
+2017,37,Kastamonu,Yerleşim Yeri Dışı,451,41,1021
+2017,38,Kayseri,Yerleşim Yeri,3043,77,4787
+2017,38,Kayseri,Yerleşim Yeri Dışı,861,85,2026
+2017,39,Kırklareli,Yerleşim Yeri,457,16,714
+2017,39,Kırklareli,Yerleşim Yeri Dışı,295,15,607
+2017,40,Kırşehir,Yerleşim Yeri,436,7,715
+2017,40,Kırşehir,Yerleşim Yeri Dışı,310,19,770
+2017,41,Kocaeli,Yerleşim Yeri,3634,80,5721
+2017,41,Kocaeli,Yerleşim Yeri Dışı,641,54,1318
+2017,42,Konya,Yerleşim Yeri,5144,170,8048
+2017,42,Konya,Yerleşim Yeri Dışı,1536,155,3584
+2017,43,Kütahya,Yerleşim Yeri,819,24,1267
+2017,43,Kütahya,Yerleşim Yeri Dışı,618,52,1345
+2017,44,Malatya,Yerleşim Yeri,1188,44,1894
+2017,44,Malatya,Yerleşim Yeri Dışı,583,57,1320
+2017,45,Manisa,Yerleşim Yeri,3314,103,4897
+2017,45,Manisa,Yerleşim Yeri Dışı,1301,107,2523
+2017,46,Kahramanmaraş,Yerleşim Yeri,2046,53,3370
+2017,46,Kahramanmaraş,Yerleşim Yeri Dışı,688,58,1640
+2017,47,Mardin,Yerleşim Yeri,599,17,924
+2017,47,Mardin,Yerleşim Yeri Dışı,456,42,1106
+2017,48,Muğla,Yerleşim Yeri,3582,97,5087
+2017,48,Muğla,Yerleşim Yeri Dışı,965,90,1751
+2017,49,Muş,Yerleşim Yeri,274,9,450
+2017,49,Muş,Yerleşim Yeri Dışı,210,16,530
+2017,50,Nevşehir,Yerleşim Yeri,776,28,1213
+2017,50,Nevşehir,Yerleşim Yeri Dışı,297,25,610
+2017,51,Niğde,Yerleşim Yeri,830,17,1243
+2017,51,Niğde,Yerleşim Yeri Dışı,333,34,691
+2017,52,Ordu,Yerleşim Yeri,1446,29,2333
+2017,52,Ordu,Yerleşim Yeri Dışı,383,11,822
+2017,53,Rize,Yerleşim Yeri,542,15,836
+2017,53,Rize,Yerleşim Yeri Dışı,296,16,596
+2017,54,Sakarya,Yerleşim Yeri,2510,28,3671
+2017,54,Sakarya,Yerleşim Yeri Dışı,689,36,1420
+2017,55,Samsun,Yerleşim Yeri,2849,79,4294
+2017,55,Samsun,Yerleşim Yeri Dışı,775,64,1738
+2017,56,Siirt,Yerleşim Yeri,363,4,513
+2017,56,Siirt,Yerleşim Yeri Dışı,171,10,426
+2017,57,Sinop,Yerleşim Yeri,312,12,508
+2017,57,Sinop,Yerleşim Yeri Dışı,268,25,561
+2017,58,Sivas,Yerleşim Yeri,958,39,1517
+2017,58,Sivas,Yerleşim Yeri Dışı,749,84,1842
+2017,59,Tekirdağ,Yerleşim Yeri,1538,42,2367
+2017,59,Tekirdağ,Yerleşim Yeri Dışı,747,54,1472
+2017,60,Tokat,Yerleşim Yeri,1160,27,1795
+2017,60,Tokat,Yerleşim Yeri Dışı,635,49,1492
+2017,61,Trabzon,Yerleşim Yeri,1322,32,2059
+2017,61,Trabzon,Yerleşim Yeri Dışı,548,45,1035
+2017,62,Tunceli,Yerleşim Yeri,90,4,138
+2017,62,Tunceli,Yerleşim Yeri Dışı,73,1,178
+2017,63,Şanlıurfa,Yerleşim Yeri,1768,30,2787
+2017,63,Şanlıurfa,Yerleşim Yeri Dışı,1118,57,2811
+2017,64,Uşak,Yerleşim Yeri,1025,19,1515
+2017,64,Uşak,Yerleşim Yeri Dışı,368,25,770
+2017,65,Van,Yerleşim Yeri,970,38,1578
+2017,65,Van,Yerleşim Yeri Dışı,367,28,990
+2017,66,Yozgat,Yerleşim Yeri,644,17,1189
+2017,66,Yozgat,Yerleşim Yeri Dışı,634,33,1506
+2017,67,Zonguldak,Yerleşim Yeri,794,28,1272
+2017,67,Zonguldak,Yerleşim Yeri Dışı,346,30,737
+2017,68,Aksaray,Yerleşim Yeri,980,12,1507
+2017,68,Aksaray,Yerleşim Yeri Dışı,471,33,1103
+2017,69,Bayburt,Yerleşim Yeri,114,5,226
+2017,69,Bayburt,Yerleşim Yeri Dışı,126,6,261
+2017,70,Karaman,Yerleşim Yeri,700,17,1035
+2017,70,Karaman,Yerleşim Yeri Dışı,228,31,530
+2017,71,Kırıkkale,Yerleşim Yeri,647,30,1104
+2017,71,Kırıkkale,Yerleşim Yeri Dışı,357,25,783
+2017,72,Batman,Yerleşim Yeri,529,5,970
+2017,72,Batman,Yerleşim Yeri Dışı,194,5,496
+2017,73,Şırnak,Yerleşim Yeri,426,17,596
+2017,73,Şırnak,Yerleşim Yeri Dışı,253,15,557
+2017,74,Bartın,Yerleşim Yeri,368,9,522
+2017,74,Bartın,Yerleşim Yeri Dışı,164,10,343
+2017,75,Ardahan,Yerleşim Yeri,94,5,150
+2017,75,Ardahan,Yerleşim Yeri Dışı,134,7,284
+2017,76,Iğdır,Yerleşim Yeri,221,3,337
+2017,76,Iğdır,Yerleşim Yeri Dışı,134,23,314
+2017,77,Yalova,Yerleşim Yeri,508,8,671
+2017,77,Yalova,Yerleşim Yeri Dışı,271,9,460
+2017,78,Karabük,Yerleşim Yeri,356,11,530
+2017,78,Karabük,Yerleşim Yeri Dışı,208,12,459
+2017,79,Kilis,Yerleşim Yeri,452,7,607
+2017,79,Kilis,Yerleşim Yeri Dışı,106,12,205
+2017,80,Osmaniye,Yerleşim Yeri,1435,31,1994
+2017,80,Osmaniye,Yerleşim Yeri Dışı,420,40,798
+2017,81,Düzce,Yerleşim Yeri,818,23,1210
+2017,81,Düzce,Yerleşim Yeri Dışı,360,24,712
+2018,1,Adana,Yerleşim Yeri,4053,106,5723
+2018,1,Adana,Yerleşim Yeri Dışı,906,59,1811
+2018,2,Adıyaman,Yerleşim Yeri,843,12,1316
+2018,2,Adıyaman,Yerleşim Yeri Dışı,427,26,980
+2018,3,Afyonkarahisar,Yerleşim Yeri,1330,60,2245
+2018,3,Afyonkarahisar,Yerleşim Yeri Dışı,868,97,1939
+2018,4,Ağrı,Yerleşim Yeri,486,13,845
+2018,4,Ağrı,Yerleşim Yeri Dışı,306,33,820
+2018,5,Amasya,Yerleşim Yeri,609,16,978
+2018,5,Amasya,Yerleşim Yeri Dışı,450,36,1056
+2018,6,Ankara,Yerleşim Yeri,10577,204,15425
+2018,6,Ankara,Yerleşim Yeri Dışı,2081,188,4264
+2018,7,Antalya,Yerleşim Yeri,7190,175,10036
+2018,7,Antalya,Yerleşim Yeri Dışı,1369,130,2801
+2018,8,Artvin,Yerleşim Yeri,209,4,361
+2018,8,Artvin,Yerleşim Yeri Dışı,201,16,397
+2018,9,Aydın,Yerleşim Yeri,2923,71,4070
+2018,9,Aydın,Yerleşim Yeri Dışı,833,69,1569
+2018,10,Balıkesir,Yerleşim Yeri,2668,52,3677
+2018,10,Balıkesir,Yerleşim Yeri Dışı,1542,102,2985
+2018,11,Bilecik,Yerleşim Yeri,392,2,601
+2018,11,Bilecik,Yerleşim Yeri Dışı,257,20,494
+2018,12,Bingöl,Yerleşim Yeri,378,2,624
+2018,12,Bingöl,Yerleşim Yeri Dışı,191,18,520
+2018,13,Bitlis,Yerleşim Yeri,343,12,671
+2018,13,Bitlis,Yerleşim Yeri Dışı,313,15,784
+2018,14,Bolu,Yerleşim Yeri,432,8,636
+2018,14,Bolu,Yerleşim Yeri Dışı,509,41,1280
+2018,15,Burdur,Yerleşim Yeri,643,13,1050
+2018,15,Burdur,Yerleşim Yeri Dışı,536,33,1170
+2018,16,Bursa,Yerleşim Yeri,5285,66,7507
+2018,16,Bursa,Yerleşim Yeri Dışı,1317,87,2653
+2018,17,Çanakkale,Yerleşim Yeri,953,31,1366
+2018,17,Çanakkale,Yerleşim Yeri Dışı,690,34,1246
+2018,18,Çankırı,Yerleşim Yeri,278,16,474
+2018,18,Çankırı,Yerleşim Yeri Dışı,358,25,860
+2018,19,Çorum,Yerleşim Yeri,1129,8,1700
+2018,19,Çorum,Yerleşim Yeri Dışı,678,56,1643
+2018,20,Denizli,Yerleşim Yeri,2595,72,3834
+2018,20,Denizli,Yerleşim Yeri Dışı,889,60,1883
+2018,21,Diyarbakır,Yerleşim Yeri,1752,22,2921
+2018,21,Diyarbakır,Yerleşim Yeri Dışı,781,51,2112
+2018,22,Edirne,Yerleşim Yeri,581,12,855
+2018,22,Edirne,Yerleşim Yeri Dışı,348,36,674
+2018,23,Elazığ,Yerleşim Yeri,1231,21,1863
+2018,23,Elazığ,Yerleşim Yeri Dışı,374,35,855
+2018,24,Erzincan,Yerleşim Yeri,607,10,939
+2018,24,Erzincan,Yerleşim Yeri Dışı,359,21,909
+2018,25,Erzurum,Yerleşim Yeri,804,15,1337
+2018,25,Erzurum,Yerleşim Yeri Dışı,655,50,1652
+2018,26,Eskişehir,Yerleşim Yeri,1784,42,2500
+2018,26,Eskişehir,Yerleşim Yeri Dışı,520,75,1143
+2018,27,Gaziantep,Yerleşim Yeri,2565,36,3819
+2018,27,Gaziantep,Yerleşim Yeri Dışı,839,53,1908
+2018,28,Giresun,Yerleşim Yeri,797,29,1343
+2018,28,Giresun,Yerleşim Yeri Dışı,326,21,725
+2018,29,Gümüşhane,Yerleşim Yeri,171,4,299
+2018,29,Gümüşhane,Yerleşim Yeri Dışı,245,24,542
+2018,30,Hakkari,Yerleşim Yeri,167,5,289
+2018,30,Hakkari,Yerleşim Yeri Dışı,82,6,267
+2018,31,Hatay,Yerleşim Yeri,3372,77,4880
+2018,31,Hatay,Yerleşim Yeri Dışı,726,52,1466
+2018,32,Isparta,Yerleşim Yeri,1153,21,1727
+2018,32,Isparta,Yerleşim Yeri Dışı,388,34,768
+2018,33,Mersin,Yerleşim Yeri,5228,124,7376
+2018,33,Mersin,Yerleşim Yeri Dışı,957,70,1874
+2018,34,İstanbul,Yerleşim Yeri,14373,336,19566
+2018,34,İstanbul,Yerleşim Yeri Dışı,2128,105,3592
+2018,35,İzmir,Yerleşim Yeri,8428,173,11087
+2018,35,İzmir,Yerleşim Yeri Dışı,1962,146,3480
+2018,36,Kars,Yerleşim Yeri,215,5,314
+2018,36,Kars,Yerleşim Yeri Dışı,253,11,647
+2018,37,Kastamonu,Yerleşim Yeri,512,17,864
+2018,37,Kastamonu,Yerleşim Yeri Dışı,496,37,1156
+2018,38,Kayseri,Yerleşim Yeri,2840,77,4469
+2018,38,Kayseri,Yerleşim Yeri Dışı,817,70,1945
+2018,39,Kırklareli,Yerleşim Yeri,474,14,691
+2018,39,Kırklareli,Yerleşim Yeri Dışı,350,40,668
+2018,40,Kırşehir,Yerleşim Yeri,478,9,790
+2018,40,Kırşehir,Yerleşim Yeri Dışı,284,25,697
+2018,41,Kocaeli,Yerleşim Yeri,3633,58,5548
+2018,41,Kocaeli,Yerleşim Yeri Dışı,674,37,1401
+2018,42,Konya,Yerleşim Yeri,5062,163,7613
+2018,42,Konya,Yerleşim Yeri Dışı,1518,131,3520
+2018,43,Kütahya,Yerleşim Yeri,893,28,1345
+2018,43,Kütahya,Yerleşim Yeri Dışı,556,48,1119
+2018,44,Malatya,Yerleşim Yeri,1260,42,2004
+2018,44,Malatya,Yerleşim Yeri Dışı,532,51,1169
+2018,45,Manisa,Yerleşim Yeri,3214,90,4624
+2018,45,Manisa,Yerleşim Yeri Dışı,1379,119,2795
+2018,46,Kahramanmaraş,Yerleşim Yeri,1995,43,3382
+2018,46,Kahramanmaraş,Yerleşim Yeri Dışı,691,71,1597
+2018,47,Mardin,Yerleşim Yeri,813,10,1282
+2018,47,Mardin,Yerleşim Yeri Dışı,447,23,1090
+2018,48,Muğla,Yerleşim Yeri,3934,91,5584
+2018,48,Muğla,Yerleşim Yeri Dışı,943,52,1848
+2018,49,Muş,Yerleşim Yeri,316,2,562
+2018,49,Muş,Yerleşim Yeri Dışı,237,19,729
+2018,50,Nevşehir,Yerleşim Yeri,743,22,1204
+2018,50,Nevşehir,Yerleşim Yeri Dışı,371,30,861
+2018,51,Niğde,Yerleşim Yeri,830,25,1359
+2018,51,Niğde,Yerleşim Yeri Dışı,305,31,638
+2018,52,Ordu,Yerleşim Yeri,1577,11,2493
+2018,52,Ordu,Yerleşim Yeri Dışı,364,15,782
+2018,53,Rize,Yerleşim Yeri,557,12,858
+2018,53,Rize,Yerleşim Yeri Dışı,262,11,527
+2018,54,Sakarya,Yerleşim Yeri,2319,37,3367
+2018,54,Sakarya,Yerleşim Yeri Dışı,706,17,1489
+2018,55,Samsun,Yerleşim Yeri,2728,67,4185
+2018,55,Samsun,Yerleşim Yeri Dışı,729,69,1647
+2018,56,Siirt,Yerleşim Yeri,354,3,520
+2018,56,Siirt,Yerleşim Yeri Dışı,187,8,477
+2018,57,Sinop,Yerleşim Yeri,346,18,511
+2018,57,Sinop,Yerleşim Yeri Dışı,286,17,624
+2018,58,Sivas,Yerleşim Yeri,1032,24,1679
+2018,58,Sivas,Yerleşim Yeri Dışı,742,60,1775
+2018,59,Tekirdağ,Yerleşim Yeri,1660,43,2394
+2018,59,Tekirdağ,Yerleşim Yeri Dışı,779,54,1625
+2018,60,Tokat,Yerleşim Yeri,1127,20,1675
+2018,60,Tokat,Yerleşim Yeri Dışı,603,63,1353
+2018,61,Trabzon,Yerleşim Yeri,1341,33,2148
+2018,61,Trabzon,Yerleşim Yeri Dışı,542,36,1132
+2018,62,Tunceli,Yerleşim Yeri,110,4,192
+2018,62,Tunceli,Yerleşim Yeri Dışı,73,5,198
+2018,63,Şanlıurfa,Yerleşim Yeri,1911,45,2898
+2018,63,Şanlıurfa,Yerleşim Yeri Dışı,1056,96,2598
+2018,64,Uşak,Yerleşim Yeri,1150,20,1781
+2018,64,Uşak,Yerleşim Yeri Dışı,349,24,783
+2018,65,Van,Yerleşim Yeri,864,28,1617
+2018,65,Van,Yerleşim Yeri Dışı,386,33,1157
+2018,66,Yozgat,Yerleşim Yeri,681,6,1232
+2018,66,Yozgat,Yerleşim Yeri Dışı,665,36,1592
+2018,67,Zonguldak,Yerleşim Yeri,839,30,1245
+2018,67,Zonguldak,Yerleşim Yeri Dışı,373,18,885
+2018,68,Aksaray,Yerleşim Yeri,957,19,1631
+2018,68,Aksaray,Yerleşim Yeri Dışı,462,32,1136
+2018,69,Bayburt,Yerleşim Yeri,112,3,210
+2018,69,Bayburt,Yerleşim Yeri Dışı,102,10,215
+2018,70,Karaman,Yerleşim Yeri,651,17,954
+2018,70,Karaman,Yerleşim Yeri Dışı,144,24,331
+2018,71,Kırıkkale,Yerleşim Yeri,635,9,1026
+2018,71,Kırıkkale,Yerleşim Yeri Dışı,399,18,968
+2018,72,Batman,Yerleşim Yeri,540,3,867
+2018,72,Batman,Yerleşim Yeri Dışı,224,5,559
+2018,73,Şırnak,Yerleşim Yeri,455,13,709
+2018,73,Şırnak,Yerleşim Yeri Dışı,250,29,586
+2018,74,Bartın,Yerleşim Yeri,350,8,514
+2018,74,Bartın,Yerleşim Yeri Dışı,196,19,401
+2018,75,Ardahan,Yerleşim Yeri,95,3,163
+2018,75,Ardahan,Yerleşim Yeri Dışı,114,13,240
+2018,76,Iğdır,Yerleşim Yeri,243,3,368
+2018,76,Iğdır,Yerleşim Yeri Dışı,80,25,211
+2018,77,Yalova,Yerleşim Yeri,515,7,682
+2018,77,Yalova,Yerleşim Yeri Dışı,215,20,359
+2018,78,Karabük,Yerleşim Yeri,402,13,593
+2018,78,Karabük,Yerleşim Yeri Dışı,237,19,588
+2018,79,Kilis,Yerleşim Yeri,449,6,643
+2018,79,Kilis,Yerleşim Yeri Dışı,104,3,208
+2018,80,Osmaniye,Yerleşim Yeri,1550,35,2154
+2018,80,Osmaniye,Yerleşim Yeri Dışı,360,27,748
+2018,81,Düzce,Yerleşim Yeri,831,23,1246
+2018,81,Düzce,Yerleşim Yeri Dışı,357,21,745
+2019,1,Adana,Yerleşim Yeri,3916,111,5625
+2019,1,Adana,Yerleşim Yeri Dışı,807,54,1702
+2019,2,Adıyaman,Yerleşim Yeri,835,12,1336
+2019,2,Adıyaman,Yerleşim Yeri Dışı,387,22,943
+2019,3,Afyonkarahisar,Yerleşim Yeri,1251,39,2019
+2019,3,Afyonkarahisar,Yerleşim Yeri Dışı,802,74,1866
+2019,4,Ağrı,Yerleşim Yeri,423,13,722
+2019,4,Ağrı,Yerleşim Yeri Dışı,212,16,573
+2019,5,Amasya,Yerleşim Yeri,570,2,936
+2019,5,Amasya,Yerleşim Yeri Dışı,379,22,905
+2019,6,Ankara,Yerleşim Yeri,9772,166,13891
+2019,6,Ankara,Yerleşim Yeri Dışı,1816,120,3807
+2019,7,Antalya,Yerleşim Yeri,6792,133,9434
+2019,7,Antalya,Yerleşim Yeri Dışı,1348,102,2709
+2019,8,Artvin,Yerleşim Yeri,209,7,308
+2019,8,Artvin,Yerleşim Yeri Dışı,190,15,398
+2019,9,Aydın,Yerleşim Yeri,2932,56,4048
+2019,9,Aydın,Yerleşim Yeri Dışı,749,51,1362
+2019,10,Balıkesir,Yerleşim Yeri,2549,41,3525
+2019,10,Balıkesir,Yerleşim Yeri Dışı,1403,88,2669
+2019,11,Bilecik,Yerleşim Yeri,349,6,502
+2019,11,Bilecik,Yerleşim Yeri Dışı,225,10,451
+2019,12,Bingöl,Yerleşim Yeri,279,1,506
+2019,12,Bingöl,Yerleşim Yeri Dışı,165,5,418
+2019,13,Bitlis,Yerleşim Yeri,295,7,612
+2019,13,Bitlis,Yerleşim Yeri Dışı,211,18,614
+2019,14,Bolu,Yerleşim Yeri,406,5,617
+2019,14,Bolu,Yerleşim Yeri Dışı,439,44,951
+2019,15,Burdur,Yerleşim Yeri,664,15,1031
+2019,15,Burdur,Yerleşim Yeri Dışı,425,34,942
+2019,16,Bursa,Yerleşim Yeri,5154,79,7217
+2019,16,Bursa,Yerleşim Yeri Dışı,1238,54,2630
+2019,17,Çanakkale,Yerleşim Yeri,837,13,1177
+2019,17,Çanakkale,Yerleşim Yeri Dışı,630,37,1222
+2019,18,Çankırı,Yerleşim Yeri,220,6,339
+2019,18,Çankırı,Yerleşim Yeri Dışı,320,30,831
+2019,19,Çorum,Yerleşim Yeri,1069,22,1592
+2019,19,Çorum,Yerleşim Yeri Dışı,592,35,1323
+2019,20,Denizli,Yerleşim Yeri,2377,46,3477
+2019,20,Denizli,Yerleşim Yeri Dışı,825,50,1743
+2019,21,Diyarbakır,Yerleşim Yeri,1720,18,2707
+2019,21,Diyarbakır,Yerleşim Yeri Dışı,585,25,1592
+2019,22,Edirne,Yerleşim Yeri,546,20,830
+2019,22,Edirne,Yerleşim Yeri Dışı,341,33,688
+2019,23,Elazığ,Yerleşim Yeri,808,25,1278
+2019,23,Elazığ,Yerleşim Yeri Dışı,324,25,690
+2019,24,Erzincan,Yerleşim Yeri,472,4,723
+2019,24,Erzincan,Yerleşim Yeri Dışı,321,14,711
+2019,25,Erzurum,Yerleşim Yeri,832,13,1436
+2019,25,Erzurum,Yerleşim Yeri Dışı,575,49,1270
+2019,26,Eskişehir,Yerleşim Yeri,1604,37,2313
+2019,26,Eskişehir,Yerleşim Yeri Dışı,506,42,1060
+2019,27,Gaziantep,Yerleşim Yeri,2732,22,4128
+2019,27,Gaziantep,Yerleşim Yeri Dışı,818,62,1914
+2019,28,Giresun,Yerleşim Yeri,727,8,1108
+2019,28,Giresun,Yerleşim Yeri Dışı,349,22,777
+2019,29,Gümüşhane,Yerleşim Yeri,128,2,220
+2019,29,Gümüşhane,Yerleşim Yeri Dışı,207,11,433
+2019,30,Hakkari,Yerleşim Yeri,137,1,270
+2019,30,Hakkari,Yerleşim Yeri Dışı,85,7,253
+2019,31,Hatay,Yerleşim Yeri,3141,51,4587
+2019,31,Hatay,Yerleşim Yeri Dışı,638,38,1431
+2019,32,Isparta,Yerleşim Yeri,1099,15,1675
+2019,32,Isparta,Yerleşim Yeri Dışı,320,17,674
+2019,33,Mersin,Yerleşim Yeri,5039,105,6957
+2019,33,Mersin,Yerleşim Yeri Dışı,907,59,1760
+2019,34,İstanbul,Yerleşim Yeri,14693,273,19493
+2019,34,İstanbul,Yerleşim Yeri Dışı,2044,95,3396
+2019,35,İzmir,Yerleşim Yeri,7934,127,10439
+2019,35,İzmir,Yerleşim Yeri Dışı,1985,123,3430
+2019,36,Kars,Yerleşim Yeri,219,3,319
+2019,36,Kars,Yerleşim Yeri Dışı,230,16,589
+2019,37,Kastamonu,Yerleşim Yeri,477,18,710
+2019,37,Kastamonu,Yerleşim Yeri Dışı,443,43,1016
+2019,38,Kayseri,Yerleşim Yeri,2643,62,4298
+2019,38,Kayseri,Yerleşim Yeri Dışı,674,53,1610
+2019,39,Kırklareli,Yerleşim Yeri,457,11,650
+2019,39,Kırklareli,Yerleşim Yeri Dışı,322,12,657
+2019,40,Kırşehir,Yerleşim Yeri,392,14,647
+2019,40,Kırşehir,Yerleşim Yeri Dışı,236,15,518
+2019,41,Kocaeli,Yerleşim Yeri,3148,57,4622
+2019,41,Kocaeli,Yerleşim Yeri Dışı,522,27,1045
+2019,42,Konya,Yerleşim Yeri,4608,141,7005
+2019,42,Konya,Yerleşim Yeri Dışı,1367,118,3102
+2019,43,Kütahya,Yerleşim Yeri,808,21,1186
+2019,43,Kütahya,Yerleşim Yeri Dışı,537,44,1128
+2019,44,Malatya,Yerleşim Yeri,1060,9,1700
+2019,44,Malatya,Yerleşim Yeri Dışı,471,31,1096
+2019,45,Manisa,Yerleşim Yeri,3059,75,4345
+2019,45,Manisa,Yerleşim Yeri Dışı,1195,86,2468
+2019,46,Kahramanmaraş,Yerleşim Yeri,1863,50,3081
+2019,46,Kahramanmaraş,Yerleşim Yeri Dışı,626,43,1425
+2019,47,Mardin,Yerleşim Yeri,748,10,1061
+2019,47,Mardin,Yerleşim Yeri Dışı,462,24,1006
+2019,48,Muğla,Yerleşim Yeri,3728,70,5214
+2019,48,Muğla,Yerleşim Yeri Dışı,898,48,1612
+2019,49,Muş,Yerleşim Yeri,308,10,535
+2019,49,Muş,Yerleşim Yeri Dışı,209,9,486
+2019,50,Nevşehir,Yerleşim Yeri,720,24,1142
+2019,50,Nevşehir,Yerleşim Yeri Dışı,356,22,763
+2019,51,Niğde,Yerleşim Yeri,771,15,1181
+2019,51,Niğde,Yerleşim Yeri Dışı,324,38,734
+2019,52,Ordu,Yerleşim Yeri,1585,37,2483
+2019,52,Ordu,Yerleşim Yeri Dışı,334,13,707
+2019,53,Rize,Yerleşim Yeri,532,8,793
+2019,53,Rize,Yerleşim Yeri Dışı,223,11,465
+2019,54,Sakarya,Yerleşim Yeri,2062,26,3004
+2019,54,Sakarya,Yerleşim Yeri Dışı,557,28,1106
+2019,55,Samsun,Yerleşim Yeri,2486,63,3824
+2019,55,Samsun,Yerleşim Yeri Dışı,647,42,1440
+2019,56,Siirt,Yerleşim Yeri,358,6,473
+2019,56,Siirt,Yerleşim Yeri Dışı,168,11,334
+2019,57,Sinop,Yerleşim Yeri,348,9,552
+2019,57,Sinop,Yerleşim Yeri Dışı,253,21,587
+2019,58,Sivas,Yerleşim Yeri,881,22,1380
+2019,58,Sivas,Yerleşim Yeri Dışı,682,60,1651
+2019,59,Tekirdağ,Yerleşim Yeri,1566,29,2228
+2019,59,Tekirdağ,Yerleşim Yeri Dışı,662,55,1287
+2019,60,Tokat,Yerleşim Yeri,1066,16,1616
+2019,60,Tokat,Yerleşim Yeri Dışı,516,42,1117
+2019,61,Trabzon,Yerleşim Yeri,1323,36,1952
+2019,61,Trabzon,Yerleşim Yeri Dışı,441,24,886
+2019,62,Tunceli,Yerleşim Yeri,83,3,146
+2019,62,Tunceli,Yerleşim Yeri Dışı,57,6,154
+2019,63,Şanlıurfa,Yerleşim Yeri,2027,45,3047
+2019,63,Şanlıurfa,Yerleşim Yeri Dışı,968,82,2362
+2019,64,Uşak,Yerleşim Yeri,968,25,1453
+2019,64,Uşak,Yerleşim Yeri Dışı,351,30,783
+2019,65,Van,Yerleşim Yeri,1039,25,1763
+2019,65,Van,Yerleşim Yeri Dışı,383,38,1249
+2019,66,Yozgat,Yerleşim Yeri,636,13,1145
+2019,66,Yozgat,Yerleşim Yeri Dışı,581,38,1471
+2019,67,Zonguldak,Yerleşim Yeri,741,25,1140
+2019,67,Zonguldak,Yerleşim Yeri Dışı,346,19,672
+2019,68,Aksaray,Yerleşim Yeri,952,21,1542
+2019,68,Aksaray,Yerleşim Yeri Dışı,437,40,1107
+2019,69,Bayburt,Yerleşim Yeri,90,2,129
+2019,69,Bayburt,Yerleşim Yeri Dışı,96,5,268
+2019,70,Karaman,Yerleşim Yeri,559,8,884
+2019,70,Karaman,Yerleşim Yeri Dışı,171,6,378
+2019,71,Kırıkkale,Yerleşim Yeri,537,11,787
+2019,71,Kırıkkale,Yerleşim Yeri Dışı,364,28,853
+2019,72,Batman,Yerleşim Yeri,637,6,995
+2019,72,Batman,Yerleşim Yeri Dışı,194,5,495
+2019,73,Şırnak,Yerleşim Yeri,462,6,728
+2019,73,Şırnak,Yerleşim Yeri Dışı,249,10,559
+2019,74,Bartın,Yerleşim Yeri,337,8,516
+2019,74,Bartın,Yerleşim Yeri Dışı,159,11,307
+2019,75,Ardahan,Yerleşim Yeri,91,5,177
+2019,75,Ardahan,Yerleşim Yeri Dışı,87,6,174
+2019,76,Iğdır,Yerleşim Yeri,245,2,356
+2019,76,Iğdır,Yerleşim Yeri Dışı,92,7,180
+2019,77,Yalova,Yerleşim Yeri,516,4,668
+2019,77,Yalova,Yerleşim Yeri Dışı,201,8,365
+2019,78,Karabük,Yerleşim Yeri,377,8,546
+2019,78,Karabük,Yerleşim Yeri Dışı,212,22,515
+2019,79,Kilis,Yerleşim Yeri,506,4,661
+2019,79,Kilis,Yerleşim Yeri Dışı,100,5,194
+2019,80,Osmaniye,Yerleşim Yeri,1457,17,1960
+2019,80,Osmaniye,Yerleşim Yeri Dışı,336,34,721
+2019,81,Düzce,Yerleşim Yeri,696,17,1046
+2019,81,Düzce,Yerleşim Yeri Dışı,306,36,686
+2020,1,Adana,Yerleşim Yeri,3403,91,4617
+2020,1,Adana,Yerleşim Yeri Dışı,750,68,1384
+2020,2,Adıyaman,Yerleşim Yeri,652,12,929
+2020,2,Adıyaman,Yerleşim Yeri Dışı,323,15,661
+2020,3,Afyonkarahisar,Yerleşim Yeri,985,48,1475
+2020,3,Afyonkarahisar,Yerleşim Yeri Dışı,744,75,1476
+2020,4,Ağrı,Yerleşim Yeri,323,12,568
+2020,4,Ağrı,Yerleşim Yeri Dışı,250,23,529
+2020,5,Amasya,Yerleşim Yeri,500,12,698
+2020,5,Amasya,Yerleşim Yeri Dışı,343,21,711
+2020,6,Ankara,Yerleşim Yeri,8067,129,10955
+2020,6,Ankara,Yerleşim Yeri Dışı,1534,132,2860
+2020,7,Antalya,Yerleşim Yeri,5852,110,7790
+2020,7,Antalya,Yerleşim Yeri Dışı,1062,64,1848
+2020,8,Artvin,Yerleşim Yeri,156,4,216
+2020,8,Artvin,Yerleşim Yeri Dışı,157,8,315
+2020,9,Aydın,Yerleşim Yeri,2467,61,3298
+2020,9,Aydın,Yerleşim Yeri Dışı,639,51,1079
+2020,10,Balıkesir,Yerleşim Yeri,2145,34,2806
+2020,10,Balıkesir,Yerleşim Yeri Dışı,1176,83,1962
+2020,11,Bilecik,Yerleşim Yeri,313,2,431
+2020,11,Bilecik,Yerleşim Yeri Dışı,236,7,451
+2020,12,Bingöl,Yerleşim Yeri,244,4,385
+2020,12,Bingöl,Yerleşim Yeri Dışı,178,10,406
+2020,13,Bitlis,Yerleşim Yeri,281,5,478
+2020,13,Bitlis,Yerleşim Yeri Dışı,207,15,525
+2020,14,Bolu,Yerleşim Yeri,308,10,423
+2020,14,Bolu,Yerleşim Yeri Dışı,351,23,660
+2020,15,Burdur,Yerleşim Yeri,454,13,653
+2020,15,Burdur,Yerleşim Yeri Dışı,348,26,651
+2020,16,Bursa,Yerleşim Yeri,4310,48,5818
+2020,16,Bursa,Yerleşim Yeri Dışı,1108,71,1975
+2020,17,Çanakkale,Yerleşim Yeri,784,19,979
+2020,17,Çanakkale,Yerleşim Yeri Dışı,549,25,906
+2020,18,Çankırı,Yerleşim Yeri,213,11,340
+2020,18,Çankırı,Yerleşim Yeri Dışı,271,16,602
+2020,19,Çorum,Yerleşim Yeri,877,24,1327
+2020,19,Çorum,Yerleşim Yeri Dışı,507,30,1022
+2020,20,Denizli,Yerleşim Yeri,1964,40,2656
+2020,20,Denizli,Yerleşim Yeri Dışı,681,48,1276
+2020,21,Diyarbakır,Yerleşim Yeri,1464,19,2218
+2020,21,Diyarbakır,Yerleşim Yeri Dışı,576,21,1287
+2020,22,Edirne,Yerleşim Yeri,485,7,670
+2020,22,Edirne,Yerleşim Yeri Dışı,287,18,495
+2020,23,Elazığ,Yerleşim Yeri,642,14,955
+2020,23,Elazığ,Yerleşim Yeri Dışı,301,18,585
+2020,24,Erzincan,Yerleşim Yeri,399,2,550
+2020,24,Erzincan,Yerleşim Yeri Dışı,301,20,751
+2020,25,Erzurum,Yerleşim Yeri,621,19,971
+2020,25,Erzurum,Yerleşim Yeri Dışı,465,30,940
+2020,26,Eskişehir,Yerleşim Yeri,1435,32,1911
+2020,26,Eskişehir,Yerleşim Yeri Dışı,408,28,829
+2020,27,Gaziantep,Yerleşim Yeri,2497,25,3612
+2020,27,Gaziantep,Yerleşim Yeri Dışı,742,45,1442
+2020,28,Giresun,Yerleşim Yeri,577,10,830
+2020,28,Giresun,Yerleşim Yeri Dışı,261,23,483
+2020,29,Gümüşhane,Yerleşim Yeri,115,3,177
+2020,29,Gümüşhane,Yerleşim Yeri Dışı,183,7,403
+2020,30,Hakkari,Yerleşim Yeri,131,4,210
+2020,30,Hakkari,Yerleşim Yeri Dışı,89,16,203
+2020,31,Hatay,Yerleşim Yeri,2912,50,4083
+2020,31,Hatay,Yerleşim Yeri Dışı,634,40,1163
+2020,32,Isparta,Yerleşim Yeri,800,25,1190
+2020,32,Isparta,Yerleşim Yeri Dışı,258,23,557
+2020,33,Mersin,Yerleşim Yeri,4345,99,5771
+2020,33,Mersin,Yerleşim Yeri Dışı,746,65,1331
+2020,34,İstanbul,Yerleşim Yeri,13814,231,17443
+2020,34,İstanbul,Yerleşim Yeri Dışı,1635,91,2571
+2020,35,İzmir,Yerleşim Yeri,7127,125,8692
+2020,35,İzmir,Yerleşim Yeri Dışı,1761,110,2817
+2020,36,Kars,Yerleşim Yeri,168,7,212
+2020,36,Kars,Yerleşim Yeri Dışı,207,14,442
+2020,37,Kastamonu,Yerleşim Yeri,389,14,590
+2020,37,Kastamonu,Yerleşim Yeri Dışı,402,29,810
+2020,38,Kayseri,Yerleşim Yeri,2301,56,3464
+2020,38,Kayseri,Yerleşim Yeri Dışı,652,56,1418
+2020,39,Kırklareli,Yerleşim Yeri,415,6,597
+2020,39,Kırklareli,Yerleşim Yeri Dışı,302,28,516
+2020,40,Kırşehir,Yerleşim Yeri,316,8,463
+2020,40,Kırşehir,Yerleşim Yeri Dışı,222,18,485
+2020,41,Kocaeli,Yerleşim Yeri,2694,55,3690
+2020,41,Kocaeli,Yerleşim Yeri Dışı,444,26,832
+2020,42,Konya,Yerleşim Yeri,3536,129,4983
+2020,42,Konya,Yerleşim Yeri Dışı,1186,125,2489
+2020,43,Kütahya,Yerleşim Yeri,626,15,871
+2020,43,Kütahya,Yerleşim Yeri Dışı,420,30,801
+2020,44,Malatya,Yerleşim Yeri,990,18,1552
+2020,44,Malatya,Yerleşim Yeri Dışı,470,36,879
+2020,45,Manisa,Yerleşim Yeri,2624,51,3554
+2020,45,Manisa,Yerleşim Yeri Dışı,996,77,1740
+2020,46,Kahramanmaraş,Yerleşim Yeri,1680,52,2457
+2020,46,Kahramanmaraş,Yerleşim Yeri Dışı,536,28,1125
+2020,47,Mardin,Yerleşim Yeri,581,10,792
+2020,47,Mardin,Yerleşim Yeri Dışı,388,26,769
+2020,48,Muğla,Yerleşim Yeri,3166,76,4169
+2020,48,Muğla,Yerleşim Yeri Dışı,712,45,1136
+2020,49,Muş,Yerleşim Yeri,261,4,429
+2020,49,Muş,Yerleşim Yeri Dışı,185,6,410
+2020,50,Nevşehir,Yerleşim Yeri,527,12,750
+2020,50,Nevşehir,Yerleşim Yeri Dışı,236,20,523
+2020,51,Niğde,Yerleşim Yeri,664,12,945
+2020,51,Niğde,Yerleşim Yeri Dışı,272,27,524
+2020,52,Ordu,Yerleşim Yeri,1299,27,1879
+2020,52,Ordu,Yerleşim Yeri Dışı,321,18,575
+2020,53,Rize,Yerleşim Yeri,426,8,611
+2020,53,Rize,Yerleşim Yeri Dışı,205,13,369
+2020,54,Sakarya,Yerleşim Yeri,1662,14,2244
+2020,54,Sakarya,Yerleşim Yeri Dışı,512,25,880
+2020,55,Samsun,Yerleşim Yeri,2226,42,3260
+2020,55,Samsun,Yerleşim Yeri Dışı,602,30,1206
+2020,56,Siirt,Yerleşim Yeri,283,3,359
+2020,56,Siirt,Yerleşim Yeri Dışı,123,4,266
+2020,57,Sinop,Yerleşim Yeri,293,8,396
+2020,57,Sinop,Yerleşim Yeri Dışı,200,15,400
+2020,58,Sivas,Yerleşim Yeri,809,25,1242
+2020,58,Sivas,Yerleşim Yeri Dışı,612,60,1285
+2020,59,Tekirdağ,Yerleşim Yeri,1319,29,1796
+2020,59,Tekirdağ,Yerleşim Yeri Dışı,557,39,1041
+2020,60,Tokat,Yerleşim Yeri,920,25,1318
+2020,60,Tokat,Yerleşim Yeri Dışı,478,23,1023
+2020,61,Trabzon,Yerleşim Yeri,1086,25,1586
+2020,61,Trabzon,Yerleşim Yeri Dışı,408,32,736
+2020,62,Tunceli,Yerleşim Yeri,83,1,125
+2020,62,Tunceli,Yerleşim Yeri Dışı,97,9,213
+2020,63,Şanlıurfa,Yerleşim Yeri,2137,56,3244
+2020,63,Şanlıurfa,Yerleşim Yeri Dışı,677,49,1542
+2020,64,Uşak,Yerleşim Yeri,663,6,962
+2020,64,Uşak,Yerleşim Yeri Dışı,309,36,644
+2020,65,Van,Yerleşim Yeri,812,14,1338
+2020,65,Van,Yerleşim Yeri Dışı,333,16,783
+2020,66,Yozgat,Yerleşim Yeri,456,17,756
+2020,66,Yozgat,Yerleşim Yeri Dışı,519,29,1154
+2020,67,Zonguldak,Yerleşim Yeri,640,15,928
+2020,67,Zonguldak,Yerleşim Yeri Dışı,237,19,468
+2020,68,Aksaray,Yerleşim Yeri,777,17,1268
+2020,68,Aksaray,Yerleşim Yeri Dışı,368,28,861
+2020,69,Bayburt,Yerleşim Yeri,66,1,105
+2020,69,Bayburt,Yerleşim Yeri Dışı,85,4,183
+2020,70,Karaman,Yerleşim Yeri,488,9,724
+2020,70,Karaman,Yerleşim Yeri Dışı,131,8,267
+2020,71,Kırıkkale,Yerleşim Yeri,422,7,640
+2020,71,Kırıkkale,Yerleşim Yeri Dışı,287,21,545
+2020,72,Batman,Yerleşim Yeri,490,6,681
+2020,72,Batman,Yerleşim Yeri Dışı,180,7,410
+2020,73,Şırnak,Yerleşim Yeri,301,10,421
+2020,73,Şırnak,Yerleşim Yeri Dışı,228,19,515
+2020,74,Bartın,Yerleşim Yeri,257,3,333
+2020,74,Bartın,Yerleşim Yeri Dışı,126,8,258
+2020,75,Ardahan,Yerleşim Yeri,66,0,131
+2020,75,Ardahan,Yerleşim Yeri Dışı,86,5,173
+2020,76,Iğdır,Yerleşim Yeri,186,4,253
+2020,76,Iğdır,Yerleşim Yeri Dışı,81,6,142
+2020,77,Yalova,Yerleşim Yeri,492,6,602
+2020,77,Yalova,Yerleşim Yeri Dışı,196,14,309
+2020,78,Karabük,Yerleşim Yeri,260,8,381
+2020,78,Karabük,Yerleşim Yeri Dışı,140,12,255
+2020,79,Kilis,Yerleşim Yeri,456,7,615
+2020,79,Kilis,Yerleşim Yeri Dışı,92,6,189
+2020,80,Osmaniye,Yerleşim Yeri,1315,21,1814
+2020,80,Osmaniye,Yerleşim Yeri Dışı,302,26,630
+2020,81,Düzce,Yerleşim Yeri,573,15,810
+2020,81,Düzce,Yerleşim Yeri Dışı,229,20,424
+2021,1,Adana,Yerleşim Yeri,3983,96,5298
+2021,1,Adana,Yerleşim Yeri Dışı,787,68,1357
+2021,2,Adıyaman,Yerleşim Yeri,913,18,1264
+2021,2,Adıyaman,Yerleşim Yeri Dışı,370,22,779
+2021,3,Afyonkarahisar,Yerleşim Yeri,1196,45,1901
+2021,3,Afyonkarahisar,Yerleşim Yeri Dışı,777,61,1558
+2021,4,Ağrı,Yerleşim Yeri,399,6,646
+2021,4,Ağrı,Yerleşim Yeri Dışı,280,14,582
+2021,5,Amasya,Yerleşim Yeri,628,14,891
+2021,5,Amasya,Yerleşim Yeri Dışı,375,32,848
+2021,6,Ankara,Yerleşim Yeri,10851,147,14204
+2021,6,Ankara,Yerleşim Yeri Dışı,1699,119,3301
+2021,7,Antalya,Yerleşim Yeri,7402,153,9812
+2021,7,Antalya,Yerleşim Yeri Dışı,1215,77,2073
+2021,8,Artvin,Yerleşim Yeri,167,2,239
+2021,8,Artvin,Yerleşim Yeri Dışı,167,6,304
+2021,9,Aydın,Yerleşim Yeri,3115,41,4022
+2021,9,Aydın,Yerleşim Yeri Dışı,685,51,1143
+2021,10,Balıkesir,Yerleşim Yeri,2612,41,3319
+2021,10,Balıkesir,Yerleşim Yeri Dışı,1268,96,2225
+2021,11,Bilecik,Yerleşim Yeri,377,4,562
+2021,11,Bilecik,Yerleşim Yeri Dışı,223,11,382
+2021,12,Bingöl,Yerleşim Yeri,383,8,572
+2021,12,Bingöl,Yerleşim Yeri Dışı,217,18,438
+2021,13,Bitlis,Yerleşim Yeri,390,8,636
+2021,13,Bitlis,Yerleşim Yeri Dışı,268,14,605
+2021,14,Bolu,Yerleşim Yeri,392,11,515
+2021,14,Bolu,Yerleşim Yeri Dışı,377,26,736
+2021,15,Burdur,Yerleşim Yeri,626,14,871
+2021,15,Burdur,Yerleşim Yeri Dışı,416,39,773
+2021,16,Bursa,Yerleşim Yeri,5487,65,7219
+2021,16,Bursa,Yerleşim Yeri Dışı,1194,69,2214
+2021,17,Çanakkale,Yerleşim Yeri,970,17,1199
+2021,17,Çanakkale,Yerleşim Yeri Dışı,598,33,991
+2021,18,Çankırı,Yerleşim Yeri,275,6,400
+2021,18,Çankırı,Yerleşim Yeri Dışı,332,20,721
+2021,19,Çorum,Yerleşim Yeri,1090,19,1530
+2021,19,Çorum,Yerleşim Yeri Dışı,589,48,1233
+2021,20,Denizli,Yerleşim Yeri,2525,56,3294
+2021,20,Denizli,Yerleşim Yeri Dışı,677,41,1284
+2021,21,Diyarbakır,Yerleşim Yeri,1850,35,2808
+2021,21,Diyarbakır,Yerleşim Yeri Dışı,764,54,1730
+2021,22,Edirne,Yerleşim Yeri,605,11,756
+2021,22,Edirne,Yerleşim Yeri Dışı,326,22,525
+2021,23,Elazığ,Yerleşim Yeri,715,20,1076
+2021,23,Elazığ,Yerleşim Yeri Dışı,341,26,721
+2021,24,Erzincan,Yerleşim Yeri,482,6,661
+2021,24,Erzincan,Yerleşim Yeri Dışı,273,19,638
+2021,25,Erzurum,Yerleşim Yeri,771,25,1206
+2021,25,Erzurum,Yerleşim Yeri Dışı,453,34,863
+2021,26,Eskişehir,Yerleşim Yeri,1809,21,2497
+2021,26,Eskişehir,Yerleşim Yeri Dışı,383,32,736
+2021,27,Gaziantep,Yerleşim Yeri,3279,29,4789
+2021,27,Gaziantep,Yerleşim Yeri Dışı,782,48,1579
+2021,28,Giresun,Yerleşim Yeri,684,12,1005
+2021,28,Giresun,Yerleşim Yeri Dışı,317,23,602
+2021,29,Gümüşhane,Yerleşim Yeri,144,6,201
+2021,29,Gümüşhane,Yerleşim Yeri Dışı,197,18,372
+2021,30,Hakkari,Yerleşim Yeri,204,3,334
+2021,30,Hakkari,Yerleşim Yeri Dışı,91,2,193
+2021,31,Hatay,Yerleşim Yeri,3744,59,5153
+2021,31,Hatay,Yerleşim Yeri Dışı,643,42,1198
+2021,32,Isparta,Yerleşim Yeri,961,22,1340
+2021,32,Isparta,Yerleşim Yeri Dışı,262,30,585
+2021,33,Mersin,Yerleşim Yeri,5380,115,6954
+2021,33,Mersin,Yerleşim Yeri Dışı,783,62,1428
+2021,34,İstanbul,Yerleşim Yeri,20107,275,24388
+2021,34,İstanbul,Yerleşim Yeri Dışı,2188,76,3237
+2021,35,İzmir,Yerleşim Yeri,9465,126,11604
+2021,35,İzmir,Yerleşim Yeri Dışı,1899,131,3126
+2021,36,Kars,Yerleşim Yeri,191,5,245
+2021,36,Kars,Yerleşim Yeri Dışı,142,12,304
+2021,37,Kastamonu,Yerleşim Yeri,495,12,661
+2021,37,Kastamonu,Yerleşim Yeri Dışı,467,21,951
+2021,38,Kayseri,Yerleşim Yeri,3086,81,4633
+2021,38,Kayseri,Yerleşim Yeri Dışı,610,52,1248
+2021,39,Kırklareli,Yerleşim Yeri,548,18,707
+2021,39,Kırklareli,Yerleşim Yeri Dışı,349,26,642
+2021,40,Kırşehir,Yerleşim Yeri,415,13,627
+2021,40,Kırşehir,Yerleşim Yeri Dışı,168,15,348
+2021,41,Kocaeli,Yerleşim Yeri,3484,73,4613
+2021,41,Kocaeli,Yerleşim Yeri Dışı,590,35,1086
+2021,42,Konya,Yerleşim Yeri,4600,153,6499
+2021,42,Konya,Yerleşim Yeri Dışı,1242,116,2476
+2021,43,Kütahya,Yerleşim Yeri,822,9,1099
+2021,43,Kütahya,Yerleşim Yeri Dışı,498,33,936
+2021,44,Malatya,Yerleşim Yeri,1238,22,1817
+2021,44,Malatya,Yerleşim Yeri Dışı,478,40,962
+2021,45,Manisa,Yerleşim Yeri,3434,70,4586
+2021,45,Manisa,Yerleşim Yeri Dışı,1131,102,1991
+2021,46,Kahramanmaraş,Yerleşim Yeri,2012,48,3021
+2021,46,Kahramanmaraş,Yerleşim Yeri Dışı,561,42,1166
+2021,47,Mardin,Yerleşim Yeri,883,13,1209
+2021,47,Mardin,Yerleşim Yeri Dışı,401,17,879
+2021,48,Muğla,Yerleşim Yeri,4312,77,5567
+2021,48,Muğla,Yerleşim Yeri Dışı,853,51,1413
+2021,49,Muş,Yerleşim Yeri,271,2,422
+2021,49,Muş,Yerleşim Yeri Dışı,157,2,378
+2021,50,Nevşehir,Yerleşim Yeri,714,17,1114
+2021,50,Nevşehir,Yerleşim Yeri Dışı,271,12,593
+2021,51,Niğde,Yerleşim Yeri,810,24,1089
+2021,51,Niğde,Yerleşim Yeri Dışı,327,30,666
+2021,52,Ordu,Yerleşim Yeri,1556,26,2138
+2021,52,Ordu,Yerleşim Yeri Dışı,305,14,552
+2021,53,Rize,Yerleşim Yeri,555,15,729
+2021,53,Rize,Yerleşim Yeri Dışı,219,10,372
+2021,54,Sakarya,Yerleşim Yeri,2097,27,2823
+2021,54,Sakarya,Yerleşim Yeri Dışı,630,32,1149
+2021,55,Samsun,Yerleşim Yeri,2769,59,3866
+2021,55,Samsun,Yerleşim Yeri Dışı,736,46,1431
+2021,56,Siirt,Yerleşim Yeri,374,9,488
+2021,56,Siirt,Yerleşim Yeri Dışı,160,7,351
+2021,57,Sinop,Yerleşim Yeri,341,11,495
+2021,57,Sinop,Yerleşim Yeri Dışı,195,10,341
+2021,58,Sivas,Yerleşim Yeri,960,23,1427
+2021,58,Sivas,Yerleşim Yeri Dışı,652,56,1500
+2021,59,Tekirdağ,Yerleşim Yeri,1916,22,2549
+2021,59,Tekirdağ,Yerleşim Yeri Dışı,629,32,1084
+2021,60,Tokat,Yerleşim Yeri,1064,14,1513
+2021,60,Tokat,Yerleşim Yeri Dışı,506,35,1095
+2021,61,Trabzon,Yerleşim Yeri,1241,15,1725
+2021,61,Trabzon,Yerleşim Yeri Dışı,381,22,666
+2021,62,Tunceli,Yerleşim Yeri,97,4,139
+2021,62,Tunceli,Yerleşim Yeri Dışı,88,7,174
+2021,63,Şanlıurfa,Yerleşim Yeri,2675,42,3650
+2021,63,Şanlıurfa,Yerleşim Yeri Dışı,1043,89,2385
+2021,64,Uşak,Yerleşim Yeri,770,11,1096
+2021,64,Uşak,Yerleşim Yeri Dışı,296,14,565
+2021,65,Van,Yerleşim Yeri,1063,31,1643
+2021,65,Van,Yerleşim Yeri Dışı,343,27,845
+2021,66,Yozgat,Yerleşim Yeri,618,11,940
+2021,66,Yozgat,Yerleşim Yeri Dışı,516,37,1119
+2021,67,Zonguldak,Yerleşim Yeri,843,14,1202
+2021,67,Zonguldak,Yerleşim Yeri Dışı,296,5,578
+2021,68,Aksaray,Yerleşim Yeri,936,29,1470
+2021,68,Aksaray,Yerleşim Yeri Dışı,438,40,985
+2021,69,Bayburt,Yerleşim Yeri,92,2,136
+2021,69,Bayburt,Yerleşim Yeri Dışı,91,6,195
+2021,70,Karaman,Yerleşim Yeri,638,5,926
+2021,70,Karaman,Yerleşim Yeri Dışı,117,7,201
+2021,71,Kırıkkale,Yerleşim Yeri,464,8,664
+2021,71,Kırıkkale,Yerleşim Yeri Dışı,265,24,552
+2021,72,Batman,Yerleşim Yeri,611,6,891
+2021,72,Batman,Yerleşim Yeri Dışı,184,7,407
+2021,73,Şırnak,Yerleşim Yeri,388,10,495
+2021,73,Şırnak,Yerleşim Yeri Dışı,246,13,442
+2021,74,Bartın,Yerleşim Yeri,309,13,391
+2021,74,Bartın,Yerleşim Yeri Dışı,135,11,253
+2021,75,Ardahan,Yerleşim Yeri,53,2,78
+2021,75,Ardahan,Yerleşim Yeri Dışı,83,6,177
+2021,76,Iğdır,Yerleşim Yeri,256,2,339
+2021,76,Iğdır,Yerleşim Yeri Dışı,77,3,177
+2021,77,Yalova,Yerleşim Yeri,580,4,692
+2021,77,Yalova,Yerleşim Yeri Dışı,220,11,339
+2021,78,Karabük,Yerleşim Yeri,372,6,534
+2021,78,Karabük,Yerleşim Yeri Dışı,176,10,356
+2021,79,Kilis,Yerleşim Yeri,552,2,730
+2021,79,Kilis,Yerleşim Yeri Dışı,102,10,179
+2021,80,Osmaniye,Yerleşim Yeri,1520,24,2048
+2021,80,Osmaniye,Yerleşim Yeri Dışı,342,22,651
+2021,81,Düzce,Yerleşim Yeri,727,22,945
+2021,81,Düzce,Yerleşim Yeri Dışı,298,17,538
+2022,1,Adana,Yerleşim Yeri,4455,88,6104
+2022,1,Adana,Yerleşim Yeri Dışı,674,54,1215
+2022,2,Adıyaman,Yerleşim Yeri,1002,14,1478
+2022,2,Adıyaman,Yerleşim Yeri Dışı,259,10,545
+2022,3,Afyonkarahisar,Yerleşim Yeri,1375,41,2151
+2022,3,Afyonkarahisar,Yerleşim Yeri Dışı,683,57,1428
+2022,4,Ağrı,Yerleşim Yeri,406,19,687
+2022,4,Ağrı,Yerleşim Yeri Dışı,190,10,405
+2022,5,Amasya,Yerleşim Yeri,749,16,1162
+2022,5,Amasya,Yerleşim Yeri Dışı,304,24,724
+2022,6,Ankara,Yerleşim Yeri,12178,151,15991
+2022,6,Ankara,Yerleşim Yeri Dışı,1539,106,2910
+2022,7,Antalya,Yerleşim Yeri,9000,205,11935
+2022,7,Antalya,Yerleşim Yeri Dışı,1023,82,1861
+2022,8,Artvin,Yerleşim Yeri,238,7,310
+2022,8,Artvin,Yerleşim Yeri Dışı,128,5,225
+2022,9,Aydın,Yerleşim Yeri,3614,53,4637
+2022,9,Aydın,Yerleşim Yeri Dışı,656,44,1086
+2022,10,Balıkesir,Yerleşim Yeri,3192,38,4206
+2022,10,Balıkesir,Yerleşim Yeri Dışı,1090,87,1915
+2022,11,Bilecik,Yerleşim Yeri,415,4,579
+2022,11,Bilecik,Yerleşim Yeri Dışı,215,12,423
+2022,12,Bingöl,Yerleşim Yeri,432,5,605
+2022,12,Bingöl,Yerleşim Yeri Dışı,156,2,323
+2022,13,Bitlis,Yerleşim Yeri,348,12,569
+2022,13,Bitlis,Yerleşim Yeri Dışı,158,9,370
+2022,14,Bolu,Yerleşim Yeri,471,6,684
+2022,14,Bolu,Yerleşim Yeri Dışı,307,39,673
+2022,15,Burdur,Yerleşim Yeri,771,12,1032
+2022,15,Burdur,Yerleşim Yeri Dışı,389,32,735
+2022,16,Bursa,Yerleşim Yeri,6116,57,8204
+2022,16,Bursa,Yerleşim Yeri Dışı,1098,70,1998
+2022,17,Çanakkale,Yerleşim Yeri,1188,30,1546
+2022,17,Çanakkale,Yerleşim Yeri Dışı,562,48,1061
+2022,18,Çankırı,Yerleşim Yeri,332,14,523
+2022,18,Çankırı,Yerleşim Yeri Dışı,281,27,660
+2022,19,Çorum,Yerleşim Yeri,1177,27,1679
+2022,19,Çorum,Yerleşim Yeri Dışı,467,30,977
+2022,20,Denizli,Yerleşim Yeri,2781,63,3738
+2022,20,Denizli,Yerleşim Yeri Dışı,526,54,1043
+2022,21,Diyarbakır,Yerleşim Yeri,1993,41,2992
+2022,21,Diyarbakır,Yerleşim Yeri Dışı,562,26,1296
+2022,22,Edirne,Yerleşim Yeri,710,16,967
+2022,22,Edirne,Yerleşim Yeri Dışı,254,12,470
+2022,23,Elazığ,Yerleşim Yeri,789,28,1186
+2022,23,Elazığ,Yerleşim Yeri Dışı,238,24,504
+2022,24,Erzincan,Yerleşim Yeri,584,4,879
+2022,24,Erzincan,Yerleşim Yeri Dışı,218,21,507
+2022,25,Erzurum,Yerleşim Yeri,807,18,1279
+2022,25,Erzurum,Yerleşim Yeri Dışı,314,32,628
+2022,26,Eskişehir,Yerleşim Yeri,1998,39,2742
+2022,26,Eskişehir,Yerleşim Yeri Dışı,334,33,642
+2022,27,Gaziantep,Yerleşim Yeri,3208,54,4742
+2022,27,Gaziantep,Yerleşim Yeri Dışı,689,57,1533
+2022,28,Giresun,Yerleşim Yeri,621,9,920
+2022,28,Giresun,Yerleşim Yeri Dışı,254,12,547
+2022,29,Gümüşhane,Yerleşim Yeri,145,6,224
+2022,29,Gümüşhane,Yerleşim Yeri Dışı,144,14,287
+2022,30,Hakkari,Yerleşim Yeri,159,5,282
+2022,30,Hakkari,Yerleşim Yeri Dışı,75,0,206
+2022,31,Hatay,Yerleşim Yeri,4240,60,5997
+2022,31,Hatay,Yerleşim Yeri Dışı,512,38,966
+2022,32,Isparta,Yerleşim Yeri,1057,20,1498
+2022,32,Isparta,Yerleşim Yeri Dışı,213,19,476
+2022,33,Mersin,Yerleşim Yeri,5842,141,7676
+2022,33,Mersin,Yerleşim Yeri Dışı,813,66,1500
+2022,34,İstanbul,Yerleşim Yeri,20712,287,25569
+2022,34,İstanbul,Yerleşim Yeri Dışı,2202,105,3298
+2022,35,İzmir,Yerleşim Yeri,10505,116,12791
+2022,35,İzmir,Yerleşim Yeri Dışı,1671,95,2737
+2022,36,Kars,Yerleşim Yeri,220,12,300
+2022,36,Kars,Yerleşim Yeri Dışı,128,7,252
+2022,37,Kastamonu,Yerleşim Yeri,588,14,861
+2022,37,Kastamonu,Yerleşim Yeri Dışı,290,23,623
+2022,38,Kayseri,Yerleşim Yeri,3293,86,4752
+2022,38,Kayseri,Yerleşim Yeri Dışı,543,45,1178
+2022,39,Kırklareli,Yerleşim Yeri,615,13,867
+2022,39,Kırklareli,Yerleşim Yeri Dışı,283,24,590
+2022,40,Kırşehir,Yerleşim Yeri,471,4,719
+2022,40,Kırşehir,Yerleşim Yeri Dışı,146,6,312
+2022,41,Kocaeli,Yerleşim Yeri,3803,65,4985
+2022,41,Kocaeli,Yerleşim Yeri Dışı,466,26,914
+2022,42,Konya,Yerleşim Yeri,5017,116,7350
+2022,42,Konya,Yerleşim Yeri Dışı,1117,128,2351
+2022,43,Kütahya,Yerleşim Yeri,952,13,1275
+2022,43,Kütahya,Yerleşim Yeri Dışı,448,30,883
+2022,44,Malatya,Yerleşim Yeri,1271,31,1846
+2022,44,Malatya,Yerleşim Yeri Dışı,354,42,733
+2022,45,Manisa,Yerleşim Yeri,3569,64,5002
+2022,45,Manisa,Yerleşim Yeri Dışı,1049,75,1967
+2022,46,Kahramanmaraş,Yerleşim Yeri,2218,55,3405
+2022,46,Kahramanmaraş,Yerleşim Yeri Dışı,484,24,1043
+2022,47,Mardin,Yerleşim Yeri,905,22,1351
+2022,47,Mardin,Yerleşim Yeri Dışı,336,18,734
+2022,48,Muğla,Yerleşim Yeri,4754,85,6198
+2022,48,Muğla,Yerleşim Yeri Dışı,817,68,1349
+2022,49,Muş,Yerleşim Yeri,307,2,434
+2022,49,Muş,Yerleşim Yeri Dışı,115,8,246
+2022,50,Nevşehir,Yerleşim Yeri,813,13,1189
+2022,50,Nevşehir,Yerleşim Yeri Dışı,269,20,492
+2022,51,Niğde,Yerleşim Yeri,782,16,1100
+2022,51,Niğde,Yerleşim Yeri Dışı,311,34,701
+2022,52,Ordu,Yerleşim Yeri,1638,28,2239
+2022,52,Ordu,Yerleşim Yeri Dışı,304,25,636
+2022,53,Rize,Yerleşim Yeri,605,3,840
+2022,53,Rize,Yerleşim Yeri Dışı,153,5,323
+2022,54,Sakarya,Yerleşim Yeri,2200,34,2935
+2022,54,Sakarya,Yerleşim Yeri Dışı,589,32,1120
+2022,55,Samsun,Yerleşim Yeri,3007,69,4176
+2022,55,Samsun,Yerleşim Yeri Dışı,619,41,1223
+2022,56,Siirt,Yerleşim Yeri,403,4,519
+2022,56,Siirt,Yerleşim Yeri Dışı,110,8,235
+2022,57,Sinop,Yerleşim Yeri,403,12,582
+2022,57,Sinop,Yerleşim Yeri Dışı,155,13,311
+2022,58,Sivas,Yerleşim Yeri,1062,26,1641
+2022,58,Sivas,Yerleşim Yeri Dışı,581,52,1501
+2022,59,Tekirdağ,Yerleşim Yeri,2162,13,2929
+2022,59,Tekirdağ,Yerleşim Yeri Dışı,635,27,1196
+2022,60,Tokat,Yerleşim Yeri,1365,19,1999
+2022,60,Tokat,Yerleşim Yeri Dışı,442,28,958
+2022,61,Trabzon,Yerleşim Yeri,1358,23,1870
+2022,61,Trabzon,Yerleşim Yeri Dışı,241,17,480
+2022,62,Tunceli,Yerleşim Yeri,117,0,187
+2022,62,Tunceli,Yerleşim Yeri Dışı,77,1,171
+2022,63,Şanlıurfa,Yerleşim Yeri,2831,35,3923
+2022,63,Şanlıurfa,Yerleşim Yeri Dışı,873,45,1956
+2022,64,Uşak,Yerleşim Yeri,864,12,1186
+2022,64,Uşak,Yerleşim Yeri Dışı,300,21,596
+2022,65,Van,Yerleşim Yeri,1215,19,1845
+2022,65,Van,Yerleşim Yeri Dışı,237,12,588
+2022,66,Yozgat,Yerleşim Yeri,658,13,1085
+2022,66,Yozgat,Yerleşim Yeri Dışı,417,35,1034
+2022,67,Zonguldak,Yerleşim Yeri,949,11,1351
+2022,67,Zonguldak,Yerleşim Yeri Dışı,272,13,544
+2022,68,Aksaray,Yerleşim Yeri,1117,36,1784
+2022,68,Aksaray,Yerleşim Yeri Dışı,219,13,451
+2022,69,Bayburt,Yerleşim Yeri,112,3,173
+2022,69,Bayburt,Yerleşim Yeri Dışı,54,1,113
+2022,70,Karaman,Yerleşim Yeri,680,8,941
+2022,70,Karaman,Yerleşim Yeri Dışı,121,9,229
+2022,71,Kırıkkale,Yerleşim Yeri,646,10,961
+2022,71,Kırıkkale,Yerleşim Yeri Dışı,189,13,399
+2022,72,Batman,Yerleşim Yeri,615,22,936
+2022,72,Batman,Yerleşim Yeri Dışı,184,13,425
+2022,73,Şırnak,Yerleşim Yeri,463,3,661
+2022,73,Şırnak,Yerleşim Yeri Dışı,198,19,459
+2022,74,Bartın,Yerleşim Yeri,356,5,465
+2022,74,Bartın,Yerleşim Yeri Dışı,105,2,251
+2022,75,Ardahan,Yerleşim Yeri,69,3,102
+2022,75,Ardahan,Yerleşim Yeri Dışı,60,2,136
+2022,76,Iğdır,Yerleşim Yeri,272,2,387
+2022,76,Iğdır,Yerleşim Yeri Dışı,61,6,109
+2022,77,Yalova,Yerleşim Yeri,772,6,999
+2022,77,Yalova,Yerleşim Yeri Dışı,166,6,305
+2022,78,Karabük,Yerleşim Yeri,438,10,623
+2022,78,Karabük,Yerleşim Yeri Dışı,139,3,291
+2022,79,Kilis,Yerleşim Yeri,607,11,796
+2022,79,Kilis,Yerleşim Yeri Dışı,94,7,162
+2022,80,Osmaniye,Yerleşim Yeri,1673,19,2221
+2022,80,Osmaniye,Yerleşim Yeri Dışı,343,18,660
+2022,81,Düzce,Yerleşim Yeri,822,15,1169
+2022,81,Düzce,Yerleşim Yeri Dışı,302,17,569
+2023,1,Adana,Yerleşim Yeri,5203,155,7186
+2023,1,Adana,Yerleşim Yeri Dışı,856,80,1686
+2023,2,Adıyaman,Yerleşim Yeri,1257,33,1867
+2023,2,Adıyaman,Yerleşim Yeri Dışı,372,34,771
+2023,3,Afyonkarahisar,Yerleşim Yeri,1645,53,2627
+2023,3,Afyonkarahisar,Yerleşim Yeri Dışı,841,85,1804
+2023,4,Ağrı,Yerleşim Yeri,472,5,844
+2023,4,Ağrı,Yerleşim Yeri Dışı,234,12,545
+2023,5,Amasya,Yerleşim Yeri,979,19,1459
+2023,5,Amasya,Yerleşim Yeri Dışı,369,33,882
+2023,6,Ankara,Yerleşim Yeri,13343,184,17802
+2023,6,Ankara,Yerleşim Yeri Dışı,2008,148,3994
+2023,7,Antalya,Yerleşim Yeri,10798,240,14315
+2023,7,Antalya,Yerleşim Yeri Dışı,1247,76,2248
+2023,8,Artvin,Yerleşim Yeri,243,8,380
+2023,8,Artvin,Yerleşim Yeri Dışı,126,4,238
+2023,9,Aydın,Yerleşim Yeri,4328,53,5762
+2023,9,Aydın,Yerleşim Yeri Dışı,704,44,1173
+2023,10,Balıkesir,Yerleşim Yeri,3733,48,5060
+2023,10,Balıkesir,Yerleşim Yeri Dışı,1283,88,2290
+2023,11,Bilecik,Yerleşim Yeri,611,6,888
+2023,11,Bilecik,Yerleşim Yeri Dışı,257,14,478
+2023,12,Bingöl,Yerleşim Yeri,506,7,803
+2023,12,Bingöl,Yerleşim Yeri Dışı,197,7,530
+2023,13,Bitlis,Yerleşim Yeri,441,5,726
+2023,13,Bitlis,Yerleşim Yeri Dışı,177,17,467
+2023,14,Bolu,Yerleşim Yeri,594,11,865
+2023,14,Bolu,Yerleşim Yeri Dışı,321,28,682
+2023,15,Burdur,Yerleşim Yeri,914,14,1352
+2023,15,Burdur,Yerleşim Yeri Dışı,435,41,894
+2023,16,Bursa,Yerleşim Yeri,7322,85,9909
+2023,16,Bursa,Yerleşim Yeri Dışı,1145,83,2280
+2023,17,Çanakkale,Yerleşim Yeri,1666,29,2189
+2023,17,Çanakkale,Yerleşim Yeri Dışı,620,42,1124
+2023,18,Çankırı,Yerleşim Yeri,400,8,649
+2023,18,Çankırı,Yerleşim Yeri Dışı,333,25,716
+2023,19,Çorum,Yerleşim Yeri,1408,31,2064
+2023,19,Çorum,Yerleşim Yeri Dışı,572,40,1210
+2023,20,Denizli,Yerleşim Yeri,3175,86,4431
+2023,20,Denizli,Yerleşim Yeri Dışı,595,56,1205
+2023,21,Diyarbakır,Yerleşim Yeri,2558,70,3964
+2023,21,Diyarbakır,Yerleşim Yeri Dışı,680,63,1574
+2023,22,Edirne,Yerleşim Yeri,858,15,1106
+2023,22,Edirne,Yerleşim Yeri Dışı,333,40,577
+2023,23,Elazığ,Yerleşim Yeri,1028,29,1675
+2023,23,Elazığ,Yerleşim Yeri Dışı,291,19,636
+2023,24,Erzincan,Yerleşim Yeri,737,14,1099
+2023,24,Erzincan,Yerleşim Yeri Dışı,281,33,648
+2023,25,Erzurum,Yerleşim Yeri,1051,31,1748
+2023,25,Erzurum,Yerleşim Yeri Dışı,332,38,699
+2023,26,Eskişehir,Yerleşim Yeri,2311,29,3326
+2023,26,Eskişehir,Yerleşim Yeri Dışı,397,47,885
+2023,27,Gaziantep,Yerleşim Yeri,4233,51,6334
+2023,27,Gaziantep,Yerleşim Yeri Dışı,919,74,1924
+2023,28,Giresun,Yerleşim Yeri,817,22,1259
+2023,28,Giresun,Yerleşim Yeri Dışı,235,14,450
+2023,29,Gümüşhane,Yerleşim Yeri,215,5,311
+2023,29,Gümüşhane,Yerleşim Yeri Dışı,163,17,324
+2023,30,Hakkari,Yerleşim Yeri,195,8,308
+2023,30,Hakkari,Yerleşim Yeri Dışı,85,4,236
+2023,31,Hatay,Yerleşim Yeri,4752,117,6781
+2023,31,Hatay,Yerleşim Yeri Dışı,758,62,1460
+2023,32,Isparta,Yerleşim Yeri,1368,27,2001
+2023,32,Isparta,Yerleşim Yeri Dışı,298,29,753
+2023,33,Mersin,Yerleşim Yeri,7288,178,10032
+2023,33,Mersin,Yerleşim Yeri Dışı,714,61,1500
+2023,34,İstanbul,Yerleşim Yeri,23459,283,29208
+2023,34,İstanbul,Yerleşim Yeri Dışı,2163,64,3244
+2023,35,İzmir,Yerleşim Yeri,11899,124,14811
+2023,35,İzmir,Yerleşim Yeri Dışı,1578,96,2652
+2023,36,Kars,Yerleşim Yeri,288,9,420
+2023,36,Kars,Yerleşim Yeri Dışı,123,25,300
+2023,37,Kastamonu,Yerleşim Yeri,713,19,1131
+2023,37,Kastamonu,Yerleşim Yeri Dışı,408,27,779
+2023,38,Kayseri,Yerleşim Yeri,4106,97,6336
+2023,38,Kayseri,Yerleşim Yeri Dışı,733,55,1773
+2023,39,Kırklareli,Yerleşim Yeri,689,13,970
+2023,39,Kırklareli,Yerleşim Yeri Dışı,399,27,814
+2023,40,Kırşehir,Yerleşim Yeri,586,18,896
+2023,40,Kırşehir,Yerleşim Yeri Dışı,135,13,328
+2023,41,Kocaeli,Yerleşim Yeri,5005,74,6731
+2023,41,Kocaeli,Yerleşim Yeri Dışı,559,41,1042
+2023,42,Konya,Yerleşim Yeri,6618,192,9675
+2023,42,Konya,Yerleşim Yeri Dışı,1224,115,2643
+2023,43,Kütahya,Yerleşim Yeri,1064,23,1536
+2023,43,Kütahya,Yerleşim Yeri Dışı,498,30,987
+2023,44,Malatya,Yerleşim Yeri,1679,41,2672
+2023,44,Malatya,Yerleşim Yeri Dışı,500,40,956
+2023,45,Manisa,Yerleşim Yeri,4122,69,5940
+2023,45,Manisa,Yerleşim Yeri Dışı,1170,77,2206
+2023,46,Kahramanmaraş,Yerleşim Yeri,2981,80,4690
+2023,46,Kahramanmaraş,Yerleşim Yeri Dışı,594,40,1231
+2023,47,Mardin,Yerleşim Yeri,991,13,1550
+2023,47,Mardin,Yerleşim Yeri Dışı,436,9,1003
+2023,48,Muğla,Yerleşim Yeri,5666,139,7637
+2023,48,Muğla,Yerleşim Yeri Dışı,766,41,1268
+2023,49,Muş,Yerleşim Yeri,353,7,598
+2023,49,Muş,Yerleşim Yeri Dışı,129,7,270
+2023,50,Nevşehir,Yerleşim Yeri,1124,29,1667
+2023,50,Nevşehir,Yerleşim Yeri Dışı,328,32,666
+2023,51,Niğde,Yerleşim Yeri,983,24,1450
+2023,51,Niğde,Yerleşim Yeri Dışı,269,24,597
+2023,52,Ordu,Yerleşim Yeri,1971,39,2817
+2023,52,Ordu,Yerleşim Yeri Dışı,296,22,624
+2023,53,Rize,Yerleşim Yeri,719,5,975
+2023,53,Rize,Yerleşim Yeri Dışı,218,15,388
+2023,54,Sakarya,Yerleşim Yeri,2780,35,3719
+2023,54,Sakarya,Yerleşim Yeri Dışı,750,50,1421
+2023,55,Samsun,Yerleşim Yeri,3617,73,4998
+2023,55,Samsun,Yerleşim Yeri Dışı,797,54,1579
+2023,56,Siirt,Yerleşim Yeri,497,8,669
+2023,56,Siirt,Yerleşim Yeri Dışı,119,10,268
+2023,57,Sinop,Yerleşim Yeri,523,7,709
+2023,57,Sinop,Yerleşim Yeri Dışı,205,15,409
+2023,58,Sivas,Yerleşim Yeri,1197,36,1894
+2023,58,Sivas,Yerleşim Yeri Dışı,631,50,1424
+2023,59,Tekirdağ,Yerleşim Yeri,2682,35,3667
+2023,59,Tekirdağ,Yerleşim Yeri Dışı,624,43,1119
+2023,60,Tokat,Yerleşim Yeri,1615,29,2205
+2023,60,Tokat,Yerleşim Yeri Dışı,550,55,1185
+2023,61,Trabzon,Yerleşim Yeri,1581,32,2351
+2023,61,Trabzon,Yerleşim Yeri Dışı,282,14,556
+2023,62,Tunceli,Yerleşim Yeri,120,0,180
+2023,62,Tunceli,Yerleşim Yeri Dışı,80,5,170
+2023,63,Şanlıurfa,Yerleşim Yeri,3721,71,5303
+2023,63,Şanlıurfa,Yerleşim Yeri Dışı,1059,73,2400
+2023,64,Uşak,Yerleşim Yeri,943,12,1298
+2023,64,Uşak,Yerleşim Yeri Dışı,308,26,604
+2023,65,Van,Yerleşim Yeri,1438,13,2327
+2023,65,Van,Yerleşim Yeri Dışı,253,21,753
+2023,66,Yozgat,Yerleşim Yeri,796,19,1298
+2023,66,Yozgat,Yerleşim Yeri Dışı,474,37,1115
+2023,67,Zonguldak,Yerleşim Yeri,1353,34,2018
+2023,67,Zonguldak,Yerleşim Yeri Dışı,241,12,472
+2023,68,Aksaray,Yerleşim Yeri,1343,44,2187
+2023,68,Aksaray,Yerleşim Yeri Dışı,253,30,533
+2023,69,Bayburt,Yerleşim Yeri,121,3,207
+2023,69,Bayburt,Yerleşim Yeri Dışı,77,5,162
+2023,70,Karaman,Yerleşim Yeri,878,19,1262
+2023,70,Karaman,Yerleşim Yeri Dışı,165,12,329
+2023,71,Kırıkkale,Yerleşim Yeri,776,24,1110
+2023,71,Kırıkkale,Yerleşim Yeri Dışı,221,14,431
+2023,72,Batman,Yerleşim Yeri,944,13,1427
+2023,72,Batman,Yerleşim Yeri Dışı,179,18,418
+2023,73,Şırnak,Yerleşim Yeri,536,7,852
+2023,73,Şırnak,Yerleşim Yeri Dışı,227,24,536
+2023,74,Bartın,Yerleşim Yeri,468,8,629
+2023,74,Bartın,Yerleşim Yeri Dışı,143,12,270
+2023,75,Ardahan,Yerleşim Yeri,82,1,111
+2023,75,Ardahan,Yerleşim Yeri Dışı,93,7,193
+2023,76,Iğdır,Yerleşim Yeri,267,12,360
+2023,76,Iğdır,Yerleşim Yeri Dışı,78,7,166
+2023,77,Yalova,Yerleşim Yeri,930,18,1241
+2023,77,Yalova,Yerleşim Yeri Dışı,173,9,339
+2023,78,Karabük,Yerleşim Yeri,592,14,866
+2023,78,Karabük,Yerleşim Yeri Dışı,169,5,337
+2023,79,Kilis,Yerleşim Yeri,779,11,1018
+2023,79,Kilis,Yerleşim Yeri Dışı,134,6,239
+2023,80,Osmaniye,Yerleşim Yeri,2155,39,3046
+2023,80,Osmaniye,Yerleşim Yeri Dışı,461,41,846
+2023,81,Düzce,Yerleşim Yeri,1122,28,1535
+2023,81,Düzce,Yerleşim Yeri Dışı,300,16,608
+2024,1,Adana,Yerleşim Yeri,6025,143,8295
+2024,1,Adana,Yerleşim Yeri Dışı,758,74,1401
+2024,2,Adıyaman,Yerleşim Yeri,1824,33,2598
+2024,2,Adıyaman,Yerleşim Yeri Dışı,403,23,843
+2024,3,Afyonkarahisar,Yerleşim Yeri,1959,58,3119
+2024,3,Afyonkarahisar,Yerleşim Yeri Dışı,723,69,1626
+2024,4,Ağrı,Yerleşim Yeri,541,7,873
+2024,4,Ağrı,Yerleşim Yeri Dışı,265,12,638
+2024,5,Amasya,Yerleşim Yeri,1199,24,1720
+2024,5,Amasya,Yerleşim Yeri Dışı,342,18,702
+2024,6,Ankara,Yerleşim Yeri,14615,177,19163
+2024,6,Ankara,Yerleşim Yeri Dışı,1969,148,3732
+2024,7,Antalya,Yerleşim Yeri,12247,224,16035
+2024,7,Antalya,Yerleşim Yeri Dışı,1154,66,2013
+2024,8,Artvin,Yerleşim Yeri,234,6,318
+2024,8,Artvin,Yerleşim Yeri Dışı,130,9,242
+2024,9,Aydın,Yerleşim Yeri,4734,82,6237
+2024,9,Aydın,Yerleşim Yeri Dışı,692,55,1207
+2024,10,Balıkesir,Yerleşim Yeri,4478,88,5898
+2024,10,Balıkesir,Yerleşim Yeri Dışı,1275,79,2269
+2024,11,Bilecik,Yerleşim Yeri,721,10,1020
+2024,11,Bilecik,Yerleşim Yeri Dışı,182,16,314
+2024,12,Bingöl,Yerleşim Yeri,563,9,934
+2024,12,Bingöl,Yerleşim Yeri Dışı,179,12,454
+2024,13,Bitlis,Yerleşim Yeri,501,8,788
+2024,13,Bitlis,Yerleşim Yeri Dışı,231,11,608
+2024,14,Bolu,Yerleşim Yeri,708,23,1014
+2024,14,Bolu,Yerleşim Yeri Dışı,312,27,637
+2024,15,Burdur,Yerleşim Yeri,1066,15,1515
+2024,15,Burdur,Yerleşim Yeri Dışı,420,47,877
+2024,16,Bursa,Yerleşim Yeri,8499,93,11253
+2024,16,Bursa,Yerleşim Yeri Dışı,1109,67,2097
+2024,17,Çanakkale,Yerleşim Yeri,1842,39,2459
+2024,17,Çanakkale,Yerleşim Yeri Dışı,586,50,996
+2024,18,Çankırı,Yerleşim Yeri,522,13,751
+2024,18,Çankırı,Yerleşim Yeri Dışı,303,21,663
+2024,19,Çorum,Yerleşim Yeri,1572,29,2293
+2024,19,Çorum,Yerleşim Yeri Dışı,558,40,1192
+2024,20,Denizli,Yerleşim Yeri,3844,74,5145
+2024,20,Denizli,Yerleşim Yeri Dışı,509,54,956
+2024,21,Diyarbakır,Yerleşim Yeri,2962,61,4547
+2024,21,Diyarbakır,Yerleşim Yeri Dışı,723,39,1648
+2024,22,Edirne,Yerleşim Yeri,999,32,1277
+2024,22,Edirne,Yerleşim Yeri Dışı,218,22,385
+2024,23,Elazığ,Yerleşim Yeri,1137,30,1779
+2024,23,Elazığ,Yerleşim Yeri Dışı,236,21,484
+2024,24,Erzincan,Yerleşim Yeri,773,7,1096
+2024,24,Erzincan,Yerleşim Yeri Dışı,257,43,624
+2024,25,Erzurum,Yerleşim Yeri,1201,30,1931
+2024,25,Erzurum,Yerleşim Yeri Dışı,413,44,838
+2024,26,Eskişehir,Yerleşim Yeri,2570,25,3508
+2024,26,Eskişehir,Yerleşim Yeri Dışı,387,25,812
+2024,27,Gaziantep,Yerleşim Yeri,5112,48,7395
+2024,27,Gaziantep,Yerleşim Yeri Dışı,866,70,1854
+2024,28,Giresun,Yerleşim Yeri,902,6,1381
+2024,28,Giresun,Yerleşim Yeri Dışı,237,11,485
+2024,29,Gümüşhane,Yerleşim Yeri,235,6,400
+2024,29,Gümüşhane,Yerleşim Yeri Dışı,164,12,349
+2024,30,Hakkari,Yerleşim Yeri,233,0,412
+2024,30,Hakkari,Yerleşim Yeri Dışı,89,5,250
+2024,31,Hatay,Yerleşim Yeri,6121,107,8630
+2024,31,Hatay,Yerleşim Yeri Dışı,750,53,1402
+2024,32,Isparta,Yerleşim Yeri,1715,31,2411
+2024,32,Isparta,Yerleşim Yeri Dışı,279,35,587
+2024,33,Mersin,Yerleşim Yeri,7620,89,10325
+2024,33,Mersin,Yerleşim Yeri Dışı,636,62,1236
+2024,34,İstanbul,Yerleşim Yeri,31171,239,37859
+2024,34,İstanbul,Yerleşim Yeri Dışı,2465,76,3555
+2024,35,İzmir,Yerleşim Yeri,13478,136,16883
+2024,35,İzmir,Yerleşim Yeri Dışı,1547,87,2498
+2024,36,Kars,Yerleşim Yeri,312,3,464
+2024,36,Kars,Yerleşim Yeri Dışı,156,7,377
+2024,37,Kastamonu,Yerleşim Yeri,821,17,1219
+2024,37,Kastamonu,Yerleşim Yeri Dışı,407,29,842
+2024,38,Kayseri,Yerleşim Yeri,4499,94,6749
+2024,38,Kayseri,Yerleşim Yeri Dışı,655,64,1373
+2024,39,Kırklareli,Yerleşim Yeri,749,15,1072
+2024,39,Kırklareli,Yerleşim Yeri Dışı,328,27,667
+2024,40,Kırşehir,Yerleşim Yeri,677,12,966
+2024,40,Kırşehir,Yerleşim Yeri Dışı,129,6,275
+2024,41,Kocaeli,Yerleşim Yeri,5957,78,7648
+2024,41,Kocaeli,Yerleşim Yeri Dışı,731,49,1283
+2024,42,Konya,Yerleşim Yeri,7306,176,10181
+2024,42,Konya,Yerleşim Yeri Dışı,1260,124,2569
+2024,43,Kütahya,Yerleşim Yeri,1352,33,1832
+2024,43,Kütahya,Yerleşim Yeri Dışı,488,40,913
+2024,44,Malatya,Yerleşim Yeri,2116,59,3343
+2024,44,Malatya,Yerleşim Yeri Dışı,431,35,841
+2024,45,Manisa,Yerleşim Yeri,4746,85,6657
+2024,45,Manisa,Yerleşim Yeri Dışı,1215,62,2127
+2024,46,Kahramanmaraş,Yerleşim Yeri,3738,70,5515
+2024,46,Kahramanmaraş,Yerleşim Yeri Dışı,589,34,1203
+2024,47,Mardin,Yerleşim Yeri,1196,20,1839
+2024,47,Mardin,Yerleşim Yeri Dışı,390,24,884
+2024,48,Muğla,Yerleşim Yeri,6484,132,8591
+2024,48,Muğla,Yerleşim Yeri Dışı,776,50,1297
+2024,49,Muş,Yerleşim Yeri,333,7,618
+2024,49,Muş,Yerleşim Yeri Dışı,134,10,358
+2024,50,Nevşehir,Yerleşim Yeri,1179,20,1670
+2024,50,Nevşehir,Yerleşim Yeri Dışı,313,23,613
+2024,51,Niğde,Yerleşim Yeri,1114,4,1640
+2024,51,Niğde,Yerleşim Yeri Dışı,304,29,614
+2024,52,Ordu,Yerleşim Yeri,2238,26,3141
+2024,52,Ordu,Yerleşim Yeri Dışı,297,14,639
+2024,53,Rize,Yerleşim Yeri,894,12,1164
+2024,53,Rize,Yerleşim Yeri Dışı,226,15,440
+2024,54,Sakarya,Yerleşim Yeri,3137,67,4215
+2024,54,Sakarya,Yerleşim Yeri Dışı,712,37,1239
+2024,55,Samsun,Yerleşim Yeri,4345,50,5962
+2024,55,Samsun,Yerleşim Yeri Dışı,772,51,1479
+2024,56,Siirt,Yerleşim Yeri,701,10,939
+2024,56,Siirt,Yerleşim Yeri Dışı,129,8,260
+2024,57,Sinop,Yerleşim Yeri,588,7,840
+2024,57,Sinop,Yerleşim Yeri Dışı,235,27,541
+2024,58,Sivas,Yerleşim Yeri,1505,25,2339
+2024,58,Sivas,Yerleşim Yeri Dışı,539,35,1266
+2024,59,Tekirdağ,Yerleşim Yeri,3118,43,4218
+2024,59,Tekirdağ,Yerleşim Yeri Dışı,552,32,1034
+2024,60,Tokat,Yerleşim Yeri,1947,28,2780
+2024,60,Tokat,Yerleşim Yeri Dışı,509,36,959
+2024,61,Trabzon,Yerleşim Yeri,1915,31,2642
+2024,61,Trabzon,Yerleşim Yeri Dışı,237,16,462
+2024,62,Tunceli,Yerleşim Yeri,149,6,219
+2024,62,Tunceli,Yerleşim Yeri Dışı,85,6,162
+2024,63,Şanlıurfa,Yerleşim Yeri,3420,85,4954
+2024,63,Şanlıurfa,Yerleşim Yeri Dışı,941,81,2000
+2024,64,Uşak,Yerleşim Yeri,1242,22,1727
+2024,64,Uşak,Yerleşim Yeri Dışı,280,22,489
+2024,65,Van,Yerleşim Yeri,1560,29,2440
+2024,65,Van,Yerleşim Yeri Dışı,321,22,890
+2024,66,Yozgat,Yerleşim Yeri,863,12,1351
+2024,66,Yozgat,Yerleşim Yeri Dışı,407,34,867
+2024,67,Zonguldak,Yerleşim Yeri,1541,35,2139
+2024,67,Zonguldak,Yerleşim Yeri Dışı,218,14,459
+2024,68,Aksaray,Yerleşim Yeri,1370,44,2165
+2024,68,Aksaray,Yerleşim Yeri Dışı,268,24,575
+2024,69,Bayburt,Yerleşim Yeri,111,3,175
+2024,69,Bayburt,Yerleşim Yeri Dışı,76,6,156
+2024,70,Karaman,Yerleşim Yeri,915,20,1244
+2024,70,Karaman,Yerleşim Yeri Dışı,161,13,320
+2024,71,Kırıkkale,Yerleşim Yeri,884,16,1361
+2024,71,Kırıkkale,Yerleşim Yeri Dışı,221,17,445
+2024,72,Batman,Yerleşim Yeri,1058,31,1573
+2024,72,Batman,Yerleşim Yeri Dışı,175,12,367
+2024,73,Şırnak,Yerleşim Yeri,768,29,1112
+2024,73,Şırnak,Yerleşim Yeri Dışı,225,12,446
+2024,74,Bartın,Yerleşim Yeri,492,15,727
+2024,74,Bartın,Yerleşim Yeri Dışı,131,13,249
+2024,75,Ardahan,Yerleşim Yeri,93,2,164
+2024,75,Ardahan,Yerleşim Yeri Dışı,79,2,204
+2024,76,Iğdır,Yerleşim Yeri,388,11,527
+2024,76,Iğdır,Yerleşim Yeri Dışı,78,4,150
+2024,77,Yalova,Yerleşim Yeri,1055,17,1387
+2024,77,Yalova,Yerleşim Yeri Dışı,147,8,260
+2024,78,Karabük,Yerleşim Yeri,754,6,1036
+2024,78,Karabük,Yerleşim Yeri Dışı,166,19,320
+2024,79,Kilis,Yerleşim Yeri,987,10,1289
+2024,79,Kilis,Yerleşim Yeri Dışı,108,8,192
+2024,80,Osmaniye,Yerleşim Yeri,2478,32,3368
+2024,80,Osmaniye,Yerleşim Yeri Dışı,412,39,779
+2024,81,Düzce,Yerleşim Yeri,1101,30,1595
+2024,81,Düzce,Yerleşim Yeri Dışı,355,27,699
+2025,1,Adana,Yerleşim Yeri,6043,131,7970
+2025,1,Adana,Yerleşim Yeri Dışı,723,67,1276
+2025,2,Adıyaman,Yerleşim Yeri,1830,30,2557
+2025,2,Adıyaman,Yerleşim Yeri Dışı,405,41,796
+2025,3,Afyonkarahisar,Yerleşim Yeri,2138,66,3235
+2025,3,Afyonkarahisar,Yerleşim Yeri Dışı,731,59,1524
+2025,4,Ağrı,Yerleşim Yeri,640,11,1032
+2025,4,Ağrı,Yerleşim Yeri Dışı,307,14,689
+2025,5,Amasya,Yerleşim Yeri,1326,18,1903
+2025,5,Amasya,Yerleşim Yeri Dışı,373,22,799
+2025,6,Ankara,Yerleşim Yeri,15550,158,20087
+2025,6,Ankara,Yerleşim Yeri Dışı,1998,132,3522
+2025,7,Antalya,Yerleşim Yeri,13027,201,16808
+2025,7,Antalya,Yerleşim Yeri Dışı,1216,57,2076
+2025,8,Artvin,Yerleşim Yeri,219,6,311
+2025,8,Artvin,Yerleşim Yeri Dışı,121,3,205
+2025,9,Aydın,Yerleşim Yeri,5324,85,6875
+2025,9,Aydın,Yerleşim Yeri Dışı,711,50,1260
+2025,10,Balıkesir,Yerleşim Yeri,4531,65,5998
+2025,10,Balıkesir,Yerleşim Yeri Dışı,1182,80,2061
+2025,11,Bilecik,Yerleşim Yeri,769,12,1094
+2025,11,Bilecik,Yerleşim Yeri Dışı,257,12,489
+2025,12,Bingöl,Yerleşim Yeri,614,7,1016
+2025,12,Bingöl,Yerleşim Yeri Dışı,207,10,503
+2025,13,Bitlis,Yerleşim Yeri,544,15,897
+2025,13,Bitlis,Yerleşim Yeri Dışı,238,12,543
+2025,14,Bolu,Yerleşim Yeri,767,11,1050
+2025,14,Bolu,Yerleşim Yeri Dışı,350,28,723
+2025,15,Burdur,Yerleşim Yeri,1120,32,1616
+2025,15,Burdur,Yerleşim Yeri Dışı,347,13,644
+2025,16,Bursa,Yerleşim Yeri,9243,87,11786
+2025,16,Bursa,Yerleşim Yeri Dışı,1051,62,1850
+2025,17,Çanakkale,Yerleşim Yeri,1925,23,2467
+2025,17,Çanakkale,Yerleşim Yeri Dışı,573,57,947
+2025,18,Çankırı,Yerleşim Yeri,536,12,845
+2025,18,Çankırı,Yerleşim Yeri Dışı,317,13,600
+2025,19,Çorum,Yerleşim Yeri,1907,23,2663
+2025,19,Çorum,Yerleşim Yeri Dışı,537,31,1183
+2025,20,Denizli,Yerleşim Yeri,4093,83,5345
+2025,20,Denizli,Yerleşim Yeri Dışı,530,50,944
+2025,21,Diyarbakır,Yerleşim Yeri,3108,65,4788
+2025,21,Diyarbakır,Yerleşim Yeri Dışı,588,44,1265
+2025,22,Edirne,Yerleşim Yeri,1041,15,1296
+2025,22,Edirne,Yerleşim Yeri Dışı,238,25,430
+2025,23,Elazığ,Yerleşim Yeri,1197,36,1798
+2025,23,Elazığ,Yerleşim Yeri Dışı,279,17,613
+2025,24,Erzincan,Yerleşim Yeri,816,10,1086
+2025,24,Erzincan,Yerleşim Yeri Dışı,283,15,550
+2025,25,Erzurum,Yerleşim Yeri,1255,24,1966
+2025,25,Erzurum,Yerleşim Yeri Dışı,416,33,922
+2025,26,Eskişehir,Yerleşim Yeri,2840,15,3707
+2025,26,Eskişehir,Yerleşim Yeri Dışı,338,21,637
+2025,27,Gaziantep,Yerleşim Yeri,5747,102,8158
+2025,27,Gaziantep,Yerleşim Yeri Dışı,785,55,1540
+2025,28,Giresun,Yerleşim Yeri,1048,13,1520
+2025,28,Giresun,Yerleşim Yeri Dışı,232,21,432
+2025,29,Gümüşhane,Yerleşim Yeri,248,4,367
+2025,29,Gümüşhane,Yerleşim Yeri Dışı,175,11,368
+2025,30,Hakkari,Yerleşim Yeri,260,4,497
+2025,30,Hakkari,Yerleşim Yeri Dışı,58,5,174
+2025,31,Hatay,Yerleşim Yeri,7273,127,10015
+2025,31,Hatay,Yerleşim Yeri Dışı,714,52,1144
+2025,32,Isparta,Yerleşim Yeri,1865,39,2582
+2025,32,Isparta,Yerleşim Yeri Dışı,302,17,631
+2025,33,Mersin,Yerleşim Yeri,8077,98,10717
+2025,33,Mersin,Yerleşim Yeri Dışı,569,76,980
+2025,34,İstanbul,Yerleşim Yeri,36681,218,44014
+2025,34,İstanbul,Yerleşim Yeri Dışı,2585,71,3703
+2025,35,İzmir,Yerleşim Yeri,13840,114,16916
+2025,35,İzmir,Yerleşim Yeri Dışı,1676,94,2647
+2025,36,Kars,Yerleşim Yeri,393,12,565
+2025,36,Kars,Yerleşim Yeri Dışı,179,17,364
+2025,37,Kastamonu,Yerleşim Yeri,874,29,1335
+2025,37,Kastamonu,Yerleşim Yeri Dışı,339,22,656
+2025,38,Kayseri,Yerleşim Yeri,4573,83,6425
+2025,38,Kayseri,Yerleşim Yeri Dışı,673,41,1396
+2025,39,Kırklareli,Yerleşim Yeri,830,17,1128
+2025,39,Kırklareli,Yerleşim Yeri Dışı,336,21,651
+2025,40,Kırşehir,Yerleşim Yeri,757,18,1125
+2025,40,Kırşehir,Yerleşim Yeri Dışı,141,4,281
+2025,41,Kocaeli,Yerleşim Yeri,6663,59,8317
+2025,41,Kocaeli,Yerleşim Yeri Dışı,1162,70,1902
+2025,42,Konya,Yerleşim Yeri,8069,171,11138
+2025,42,Konya,Yerleşim Yeri Dışı,1229,104,2541
+2025,43,Kütahya,Yerleşim Yeri,1640,31,2308
+2025,43,Kütahya,Yerleşim Yeri Dışı,491,29,902
+2025,44,Malatya,Yerleşim Yeri,2267,57,3358
+2025,44,Malatya,Yerleşim Yeri Dışı,343,25,620
+2025,45,Manisa,Yerleşim Yeri,5580,91,7491
+2025,45,Manisa,Yerleşim Yeri Dışı,948,81,1682
+2025,46,Kahramanmaraş,Yerleşim Yeri,3814,98,5624
+2025,46,Kahramanmaraş,Yerleşim Yeri Dışı,673,53,1359
+2025,47,Mardin,Yerleşim Yeri,1300,20,1905
+2025,47,Mardin,Yerleşim Yeri Dışı,436,23,948
+2025,48,Muğla,Yerleşim Yeri,6404,110,8495
+2025,48,Muğla,Yerleşim Yeri Dışı,789,44,1257
+2025,49,Muş,Yerleşim Yeri,426,0,711
+2025,49,Muş,Yerleşim Yeri Dışı,119,7,259
+2025,50,Nevşehir,Yerleşim Yeri,1349,25,1952
+2025,50,Nevşehir,Yerleşim Yeri Dışı,327,24,631
+2025,51,Niğde,Yerleşim Yeri,1277,19,1806
+2025,51,Niğde,Yerleşim Yeri Dışı,307,32,600
+2025,52,Ordu,Yerleşim Yeri,2642,24,3581
+2025,52,Ordu,Yerleşim Yeri Dışı,277,9,546
+2025,53,Rize,Yerleşim Yeri,931,14,1222
+2025,53,Rize,Yerleşim Yeri Dışı,220,14,413
+2025,54,Sakarya,Yerleşim Yeri,3602,42,4723
+2025,54,Sakarya,Yerleşim Yeri Dışı,771,60,1315
+2025,55,Samsun,Yerleşim Yeri,4854,39,6341
+2025,55,Samsun,Yerleşim Yeri Dışı,767,47,1371
+2025,56,Siirt,Yerleşim Yeri,732,11,975
+2025,56,Siirt,Yerleşim Yeri Dışı,99,7,172
+2025,57,Sinop,Yerleşim Yeri,700,11,984
+2025,57,Sinop,Yerleşim Yeri Dışı,219,10,460
+2025,58,Sivas,Yerleşim Yeri,1502,30,2322
+2025,58,Sivas,Yerleşim Yeri Dışı,625,50,1435
+2025,59,Tekirdağ,Yerleşim Yeri,3403,16,4326
+2025,59,Tekirdağ,Yerleşim Yeri Dışı,569,31,949
+2025,60,Tokat,Yerleşim Yeri,2078,28,2827
+2025,60,Tokat,Yerleşim Yeri Dışı,551,33,1259
+2025,61,Trabzon,Yerleşim Yeri,2234,34,3038
+2025,61,Trabzon,Yerleşim Yeri Dışı,306,15,541
+2025,62,Tunceli,Yerleşim Yeri,139,2,209
+2025,62,Tunceli,Yerleşim Yeri Dışı,114,7,226
+2025,63,Şanlıurfa,Yerleşim Yeri,3614,85,5266
+2025,63,Şanlıurfa,Yerleşim Yeri Dışı,782,67,1721
+2025,64,Uşak,Yerleşim Yeri,1243,21,1735
+2025,64,Uşak,Yerleşim Yeri Dışı,319,26,588
+2025,65,Van,Yerleşim Yeri,1714,22,2541
+2025,65,Van,Yerleşim Yeri Dışı,325,37,843
+2025,66,Yozgat,Yerleşim Yeri,980,14,1466
+2025,66,Yozgat,Yerleşim Yeri Dışı,410,34,882
+2025,67,Zonguldak,Yerleşim Yeri,1682,24,2321
+2025,67,Zonguldak,Yerleşim Yeri Dışı,205,4,383
+2025,68,Aksaray,Yerleşim Yeri,1339,30,1991
+2025,68,Aksaray,Yerleşim Yeri Dışı,254,24,531
+2025,69,Bayburt,Yerleşim Yeri,161,7,214
+2025,69,Bayburt,Yerleşim Yeri Dışı,72,5,144
+2025,70,Karaman,Yerleşim Yeri,1057,17,1434
+2025,70,Karaman,Yerleşim Yeri Dışı,129,10,212
+2025,71,Kırıkkale,Yerleşim Yeri,1025,22,1460
+2025,71,Kırıkkale,Yerleşim Yeri Dışı,217,8,434
+2025,72,Batman,Yerleşim Yeri,1358,31,1934
+2025,72,Batman,Yerleşim Yeri Dışı,215,7,427
+2025,73,Şırnak,Yerleşim Yeri,748,18,1055
+2025,73,Şırnak,Yerleşim Yeri Dışı,242,16,502
+2025,74,Bartın,Yerleşim Yeri,534,6,786
+2025,74,Bartın,Yerleşim Yeri Dışı,123,7,228
+2025,75,Ardahan,Yerleşim Yeri,83,2,136
+2025,75,Ardahan,Yerleşim Yeri Dışı,86,3,158
+2025,76,Iğdır,Yerleşim Yeri,445,14,580
+2025,76,Iğdır,Yerleşim Yeri Dışı,75,10,128
+2025,77,Yalova,Yerleşim Yeri,1310,12,1674
+2025,77,Yalova,Yerleşim Yeri Dışı,175,6,273
+2025,78,Karabük,Yerleşim Yeri,818,15,1124
+2025,78,Karabük,Yerleşim Yeri Dışı,174,9,303
+2025,79,Kilis,Yerleşim Yeri,616,14,864
+2025,79,Kilis,Yerleşim Yeri Dışı,90,7,182
+2025,80,Osmaniye,Yerleşim Yeri,2807,24,3751
+2025,80,Osmaniye,Yerleşim Yeri Dışı,448,34,823
+2025,81,Düzce,Yerleşim Yeri,1264,26,1680
+2025,81,Düzce,Yerleşim Yeri Dışı,285,16,544
